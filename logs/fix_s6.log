@@ -1,0 +1,38 @@
+protein arm: prot_latent_leakfree
+6430 proteins scored in >=8 held-out tissues
+STRING: 80672 high-confidence edges among measured proteins
+{
+  "n_proteins": 6430,
+  "gap_median": -0.031366646289825426,
+  "gap_q": {
+    "0.1": -0.29812998175621025,
+    "0.25": -0.1465369686484336,
+    "0.5": -0.031366646289825426,
+    "0.75": 0.06608791649341582,
+    "0.9": 0.2506452202796939
+  },
+  "frac_gap_gt_0.1": 0.20699844479004664,
+  "prot_latent_median": 0.019183650612831102,
+  "spearman_gap_vs_abundance": {
+    "rho": 0.19640534920576314,
+    "p": 6.210211994637311e-57
+  },
+  "spearman_gap_vs_detection": {
+    "rho": 0.3727798326457155,
+    "p": 3.830028849467426e-211
+  },
+  "spearman_gap_vs_sd": {
+    "rho": 0.19663002078893502,
+    "p": 4.6174905257665044e-57
+  },
+  "spearman_gap_vs_string_degree": {
+    "rho": 0.32327918338921646,
+    "p": 2.5812983304363716e-156
+  },
+  "partial_spearman_gap_vs_degree_given_abundance_detection": {
+    "rho": 0.2990798369274005,
+    "p": 5.317900731399776e-133,
+    "n": 6430
+  }
+}
+top gap: RPS21, EIF3I, PSMA6, PSMA5, PFDN6, PSMB1, PSMC5, PSMA3, PSMA1, RPSA, PFDN1, RPS20, RPS17, PSMA4, CCT2, CCT7, ATXN2L, CCT6A, PSMC4, EIF3A

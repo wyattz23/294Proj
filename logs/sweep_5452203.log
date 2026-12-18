@@ -1,0 +1,192 @@
++ source /usr/local/linux/miniforge-3.13/etc/profile.d/conda.sh
+++ export CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ export _CONDA_ROOT=/usr/local/linux/miniforge-3.13
+++ _CONDA_ROOT=/usr/local/linux/miniforge-3.13
+++ '[' -z x ']'
++ conda activate /scratch/users/xiangz/conda/envs/pvae
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate /scratch/users/xiangz/conda/envs/pvae
++ '[' -n '' ']'
++ local ask_conda
+++ PS1=
+++ __conda_exe shell.posix activate /scratch/users/xiangz/conda/envs/pvae
+++ '[' -n '' ']'
+++ /usr/local/linux/miniforge-3.13/bin/conda shell.posix activate /scratch/users/xiangz/conda/envs/pvae
++ ask_conda='. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/selenium-manager_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/proj4-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/libglib_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/geotiff-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/gdal-deactivate.sh"
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(pvae) '\''
+export PATH='\''/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin'\''
+export CONDA_PREFIX='\''/scratch/users/xiangz/conda/envs/pvae'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''pvae'\''
+export CONDA_PROMPT_MODIFIER='\''(pvae) '\''
+export CONDA_PREFIX_1='\''/usr/local/linux/miniforge-3.13'\''
+export CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export _CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/usr/local/linux/miniforge-3.13/bin/python'\''
+export _CONDA_ROOT='\''/usr/local/linux/miniforge-3.13'\'''
++ eval '. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/selenium-manager_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/proj4-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/libglib_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/geotiff-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/gdal-deactivate.sh"
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(pvae) '\''
+export PATH='\''/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin'\''
+export CONDA_PREFIX='\''/scratch/users/xiangz/conda/envs/pvae'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''pvae'\''
+export CONDA_PROMPT_MODIFIER='\''(pvae) '\''
+export CONDA_PREFIX_1='\''/usr/local/linux/miniforge-3.13'\''
+export CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export _CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/usr/local/linux/miniforge-3.13/bin/python'\''
+export _CONDA_ROOT='\''/usr/local/linux/miniforge-3.13'\'''
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/selenium-manager_deactivate.sh
++++ '[' x ']'
++++ export SE_MANAGER_PATH=/usr/local/linux/miniforge-3.13/bin/selenium-manager
++++ SE_MANAGER_PATH=/usr/local/linux/miniforge-3.13/bin/selenium-manager
++++ unset SE_MANAGER_PATH_CONDA_BACKUP
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/proj4-deactivate.sh
++++ unset PROJ_DATA
++++ unset PROJ_NETWORK
++++ '[' -n '' ']'
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/libglib_deactivate.sh
++++ export GSETTINGS_SCHEMA_DIR=
++++ GSETTINGS_SCHEMA_DIR=
++++ unset GSETTINGS_SCHEMA_DIR_CONDA_BACKUP
++++ '[' -z ']'
++++ unset GSETTINGS_SCHEMA_DIR
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/geotiff-deactivate.sh
++++ unset GEOTIFF_CSV
++++ '[' -n '' ']'
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/gdal-deactivate.sh
++++ unset GDAL_DATA
++++ '[' -n '' ']'
++++ unset GDAL_DRIVER_PATH
++++ '[' -n '' ']'
++++ unset CPL_ZIP_ENCODING
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ PS1='(pvae) '
+++ export PATH=/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin
+++ PATH=/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin
+++ export CONDA_PREFIX=/scratch/users/xiangz/conda/envs/pvae
+++ CONDA_PREFIX=/scratch/users/xiangz/conda/envs/pvae
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=pvae
+++ CONDA_DEFAULT_ENV=pvae
+++ export 'CONDA_PROMPT_MODIFIER=(pvae) '
+++ CONDA_PROMPT_MODIFIER='(pvae) '
+++ export CONDA_PREFIX_1=/usr/local/linux/miniforge-3.13
+++ CONDA_PREFIX_1=/usr/local/linux/miniforge-3.13
+++ export CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ export _CONDA_ROOT=/usr/local/linux/miniforge-3.13
+++ _CONDA_ROOT=/usr/local/linux/miniforge-3.13
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /scratch/users/xiangz/294Proj
++ python -c 'import torch;print('\''CUDA'\'',torch.cuda.is_available(),torch.cuda.get_device_name(0))'
+CUDA True NVIDIA A100 80GB PCIe
++ EP=3000
++ run nb --likelihood nb --detection none
++ echo '=== nb ==='
+=== nb ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood nb --detection none --name nb
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 17004.9 val 16808.5
+ep 400 train 16219.9 val 16401.9
+ep 600 train 15674.3 val 16240.7
+ep 800 train 15280.1 val 16229.6
+early stop at epoch 940
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "nb",
+    "likelihood": "nb",
+    "decoder": "mlp",
+    "detection": "none",
+    "no_mask_input": false,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 713,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.8815038800239563,
+  "val": {
+    "loss": 16191.8662109375,
+    "ll_obs": -16168.720703125,
+    "kl": 23.149141311645508,
+    "det": 0.0,
+    "rmse": 0.885792076587677,
+    "pearson": 0.893196702003479,
+    "n_entries": 47412
+  },
+  "test": {
+    "loss": 16646.39453125,
+    "ll_obs": -16623.4375,
+    "kl": 22.956390380859375,
+    "det": 0.0,
+    "rmse": 0.8692471981048584,
+    "pearson": 0.8947679996490479,
+    "n_entries": 74105
+  },
+  "train_entries": {
+    "loss": 15276.662109375,
+    "ll_obs": -15252.328125,
+    "kl": 24.33363151550293,
+    "det": 0.0,
+    "rmse": 0.8634982109069824,
+    "pearson": 0.8980535864830017,
+    "n_entries": 370335
+  }
+}
++ run gauss_nodet --likelihood gaussian --detection none --no_mask_input
++ echo '=== gauss_nodet ==='
+=== gauss_nodet ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood gaussian --detection none --no_mask_input --name gauss_nodet
+slurmstepd-luthien: error: *** JOB 5452203 ON luthien CANCELLED AT 2026-12-15T00:14:41 ***

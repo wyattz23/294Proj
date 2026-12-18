@@ -1,0 +1,15 @@
+protein fold 0 done
+protein fold 1 done
+protein fold 2 done
+protein fold 3 done
+protein fold 4 done
+{
+  "n": 110140,
+  "median_leakfree": 0.02779519557952881,
+  "median_leaky": 0.21428126096725464,
+  "frac_positive_leakfree": 0.5615489377156346,
+  "tissue_vote_leakfree": 0.03810792499118381,
+  "tissue_vote_leaky": 0.23171466257837084,
+  "paired_drop_median": 0.175668865442276
+}
+=== S7 DONE ===

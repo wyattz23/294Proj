@@ -1,0 +1,26 @@
+55617 protein x lineage rows with both arms and a ceiling
+reproducibility     n  n_proteins  within_procan  cross_platform  frac_cp_positive  median_ceiling_r2
+        r < 0.2  9038        1350       0.078673       -0.076314          0.233237           0.012135
+        0.2-0.4 17003        2063       0.186363       -0.076994          0.292889           0.099164
+        0.4-0.6 21037        2102       0.353515       -0.076922          0.362932           0.245448
+        r > 0.6  8539         756       0.359761       -0.076654          0.407893           0.433071
+                 group     n  n_proteins  median_cross_platform_r  within_procan  cross_platform  frac_cp_positive
+large obligate complex  2595         226                 0.304818       0.751410       -0.073642          0.379961
+                 other 53022        6045                 0.422605       0.237164       -0.076913          0.324771
+{
+  "reproducible_complex": {
+    "n": 745,
+    "n_proteins": 64,
+    "cross_platform_median": -0.1256176233291626,
+    "frac_positive": 0.363758389261745,
+    "within_procan_median": 0.653916597366333
+  },
+  "reproducible_other": {
+    "n": 28831,
+    "n_proteins": 2794,
+    "cross_platform_median": -0.0763461589813232,
+    "frac_positive": 0.37622697790572646,
+    "within_procan_median": 0.3480011820793152
+  },
+  "reproducible_complex_vs_other_p": 0.9933884958234059
+}

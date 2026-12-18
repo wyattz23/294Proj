@@ -1,0 +1,94 @@
+{'e3_ligase': 483, 'rbp': 406, 'proteasome_tx': 58, 'chaperone': 185}
+baseline -0.04809281144217148
+  e3_ligase null 0: +0.0423
+  e3_ligase null 1: +0.0530
+  e3_ligase null 2: +0.0544
+  e3_ligase null 3: +0.0512
+  e3_ligase null 4: +0.0390
+  e3_ligase null 5: +0.0476
+  e3_ligase null 6: +0.0389
+  e3_ligase null 7: +0.0443
+  e3_ligase null 8: +0.0467
+  e3_ligase null 9: +0.0421
+e3_ligase {"gain": 0.041764421874997404, "null_mean": 0.04595775375743123, "null_max": 0.05440697789516513, "n_null_ge": 8, "median_base": -0.04809281144217148, "median_full": -0.005827768946865652, "frac_proteins_improved": 0.6911144578313253}
+  rbp null 0: +0.0337
+  rbp null 1: +0.0458
+  rbp null 2: +0.0384
+  rbp null 3: +0.0452
+  rbp null 4: +0.0445
+  rbp null 5: +0.0337
+  rbp null 6: +0.0306
+  rbp null 7: +0.0459
+  rbp null 8: +0.0251
+  rbp null 9: +0.0436
+rbp {"gain": 0.036705276471438175, "null_mean": 0.03866138571621964, "null_max": 0.04591152291158862, "n_null_ge": 6, "median_base": -0.04809281144217148, "median_full": 0.00035262115230799695, "frac_proteins_improved": 0.6662650602409639}
+  proteasome_tx null 0: +0.0195
+  proteasome_tx null 1: +0.0080
+  proteasome_tx null 2: +0.0128
+  proteasome_tx null 3: +0.0194
+  proteasome_tx null 4: +0.0188
+  proteasome_tx null 5: +0.0304
+  proteasome_tx null 6: +0.0123
+  proteasome_tx null 7: +0.0170
+  proteasome_tx null 8: +0.0187
+  proteasome_tx null 9: +0.0245
+proteasome_tx {"gain": -0.006071600031219149, "null_mean": 0.01812818391719982, "null_max": 0.030378383840730938, "n_null_ge": 10, "median_base": -0.04809281144217148, "median_full": -0.05975729682543107, "frac_proteins_improved": 0.4588855421686747}
+  chaperone null 0: +0.0200
+  chaperone null 1: +0.0162
+  chaperone null 2: +0.0096
+  chaperone null 3: +0.0272
+  chaperone null 4: +0.0205
+  chaperone null 5: +0.0191
+  chaperone null 6: +0.0155
+  chaperone null 7: +0.0195
+  chaperone null 8: +0.0230
+  chaperone null 9: +0.0299
+chaperone {"gain": 0.019066534024465565, "null_mean": 0.02004791533732713, "null_max": 0.029914737998444296, "n_null_ge": 7, "median_base": -0.04809281144217148, "median_full": -0.02091911826278625, "frac_proteins_improved": 0.5865963855421686}
+{
+ "n_lines": 874,
+ "n_proteins": 6640,
+ "K": 20,
+ "set_sizes": {
+  "e3_ligase": 483,
+  "rbp": 406,
+  "proteasome_tx": 58,
+  "chaperone": 185
+ },
+ "median_own_mrna": -0.04809281144217148,
+ "e3_ligase": {
+  "gain": 0.041764421874997404,
+  "null_mean": 0.04595775375743123,
+  "null_max": 0.05440697789516513,
+  "n_null_ge": 8,
+  "median_base": -0.04809281144217148,
+  "median_full": -0.005827768946865652,
+  "frac_proteins_improved": 0.6911144578313253
+ },
+ "rbp": {
+  "gain": 0.036705276471438175,
+  "null_mean": 0.03866138571621964,
+  "null_max": 0.04591152291158862,
+  "n_null_ge": 6,
+  "median_base": -0.04809281144217148,
+  "median_full": 0.00035262115230799695,
+  "frac_proteins_improved": 0.6662650602409639
+ },
+ "proteasome_tx": {
+  "gain": -0.006071600031219149,
+  "null_mean": 0.01812818391719982,
+  "null_max": 0.030378383840730938,
+  "n_null_ge": 10,
+  "median_base": -0.04809281144217148,
+  "median_full": -0.05975729682543107,
+  "frac_proteins_improved": 0.4588855421686747
+ },
+ "chaperone": {
+  "gain": 0.019066534024465565,
+  "null_mean": 0.02004791533732713,
+  "null_max": 0.029914737998444296,
+  "n_null_ge": 7,
+  "median_base": -0.04809281144217148,
+  "median_full": -0.02091911826278625,
+  "frac_proteins_improved": 0.5865963855421686
+ }
+}

@@ -1,0 +1,38 @@
+protein arm: prot_latent_leakfree
+6429 proteins scored in >=8 held-out tissues
+STRING: 80672 high-confidence edges among measured proteins
+{
+  "n_proteins": 6429,
+  "gap_median": 0.07843303680419919,
+  "gap_q": {
+    "0.1": -0.13641922473907472,
+    "0.25": -0.0289161801338196,
+    "0.5": 0.07843303680419919,
+    "0.75": 0.28468897938728344,
+    "0.9": 0.5254025876522065
+  },
+  "frac_gap_gt_0.1": 0.46274692798257894,
+  "prot_latent_median": 0.18468004465103147,
+  "spearman_gap_vs_abundance": {
+    "rho": 0.48352165768977856,
+    "p": 0.0
+  },
+  "spearman_gap_vs_detection": {
+    "rho": 0.6538826421027218,
+    "p": 0.0
+  },
+  "spearman_gap_vs_sd": {
+    "rho": 0.0031792062702309153,
+    "p": 0.7988287923483246
+  },
+  "spearman_gap_vs_string_degree": {
+    "rho": 0.3548405054210764,
+    "p": 4.3178033607676773e-190
+  },
+  "partial_spearman_gap_vs_degree_given_abundance_detection": {
+    "rho": 0.3181184184356809,
+    "p": 3.9086866830354524e-151,
+    "n": 6429
+  }
+}
+top gap: RPS9, RPS15A, RPS3, RACK1, RPSA, RPS13, RPS2, RPS20, RPS18, RPL7, RPS7, RPL21, RPS25, RPS11, RPS3A, RPL8, RPS8, RPS19, RPL7A, UTP18

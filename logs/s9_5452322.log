@@ -1,0 +1,45 @@
+292 lines shared between ProCan and CCLE
+cross-platform r median 0.376
+12 lineage folds covering 248 lines: Lung(67), Breast(27), Haematopoietic and Lymphoid(27), Large Intestine(24), Skin(23), Pancreas(16), Ovary(12), Esophagus(12), Central Nervous System(10), Liver(10), Stomach(10), Kidney(10)
+protein fold 0 done
+protein fold 1 done
+protein fold 2 done
+protein fold 3 done
+protein fold 4 done
+{
+  "n_lines_shared": 292,
+  "n_proteins_scored": 6403,
+  "cross_platform_r_median": 0.3757271744747317,
+  "cross_platform_r_q": {
+    "0.1": 0.08776352832568712,
+    "0.25": 0.2270457388959704,
+    "0.5": 0.3757271744747317,
+    "0.75": 0.5134755208252277,
+    "0.9": 0.6158937471581644
+  },
+  "frac_r_below_0.3": 0.3662345775417773,
+  "ceiling_r2_median": 0.14117090963876547,
+  "crossplatform_n": 61471,
+  "crossplatform_median_r2": -0.09291791915893555,
+  "crossplatform_frac_positive": 0.279660327634169,
+  "crossplatform_tissue_vote": -0.1191879113515218,
+  "crossplatform_per_tissue": {
+    "Breast": -0.0659,
+    "Central Nervous System": -0.1409,
+    "Esophagus": -0.1459,
+    "Haematopoietic and Lymphoid": -0.2797,
+    "Kidney": -0.2173,
+    "Large Intestine": -0.0412,
+    "Liver": -0.1354,
+    "Lung": -0.026,
+    "Ovary": -0.1562,
+    "Pancreas": -0.0894,
+    "Skin": -0.117,
+    "Stomach": -0.0152
+  },
+  "matched_n": 61455,
+  "within_procan_median_on_matched": 0.0461427569389343,
+  "crossplatform_median_on_matched": -0.0929408073425293,
+  "paired_drop_median": 0.19058883190155024
+}
+=== S9 DONE ===

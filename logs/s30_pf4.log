@@ -1,0 +1,53 @@
+/scratch/users/xiangz/294Proj/src/train_v4.py:167: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  hist.append({"epoch": ep + 1, "loss": float(o["loss"]), "val_rmse": vr})
+early stop 660
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s5fold",
+    "name": "pf4",
+    "likelihood": "studentt",
+    "detection": "selfmask",
+    "decoder": "linear",
+    "latent": 64,
+    "hidden": 512,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 4000,
+    "lr": 0.005,
+    "wd": 0.0,
+    "patience": 400,
+    "seed": 0,
+    "distill_encoder": false,
+    "protein_fold": 4,
+    "n_protein_folds": 5
+  },
+  "minutes": 10.530709858735403,
+  "val_rmse": 0.8452183604240417,
+  "mcar_rmse": 0.84986412525177,
+  "mcar_bias": -0.11808948218822479,
+  "mcar_pearson": 0.5862705707550049,
+  "mcar_n": 196672,
+  "mcar_per_protein_r_median": 0.652458518743515,
+  "mcar_loglik": -1.1424853801727295,
+  "mcar_testlines_rmse": 0.8284499645233154,
+  "mcar_testlines_bias": -0.11561214178800583,
+  "mcar_testlines_pearson": 0.585541307926178,
+  "mcar_testlines_n": 29386,
+  "mcar_testlines_per_protein_r_median": null,
+  "mcar_testlines_loglik": -1.1134378910064697,
+  "mnar_rmse": 0.9321057200431824,
+  "mnar_bias": -0.039947666227817535,
+  "mnar_pearson": 0.4841514229774475,
+  "mnar_n": 196964,
+  "mnar_per_protein_r_median": 0.5302473604679108,
+  "mnar_loglik": -1.2937403917312622,
+  "mnar_testlines_rmse": 0.9200049638748169,
+  "mnar_testlines_bias": -0.04255496338009834,
+  "mnar_testlines_pearson": 0.4814590513706207,
+  "mnar_testlines_n": 29450,
+  "mnar_testlines_per_protein_r_median": null,
+  "mnar_testlines_loglik": -1.2825908660888672,
+  "detection_auc": 0.9020700097257466
+}

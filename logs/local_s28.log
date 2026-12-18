@@ -1,0 +1,33 @@
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+Bladder
+Bone
+Breast
+Central Nervous System
+Esophagus
+Haematopoietic and Lymphoid
+Head and Neck
+Kidney
+Large Intestine
+Liver
+Lung
+Ovary
+Pancreas
+Peripheral Nervous System
+Skin
+Soft Tissue
+Stomach
+Thyroid
+in_sample {"own": {"global_median": 0.10564306724563771, "global_gt_0.5": 193, "within_median": -0.018416315236054248, "within_frac_pos": 0.4350903614457831, "within_gt_0.5": 41}, "screened": {"global_median": 0.25426483365372415, "global_gt_0.5": 404, "within_median": 0.13348160911506418, "within_frac_pos": 0.9984939759036144, "within_gt_0.5": 94}, "edge_global": 0.12726627824925874, "edge_within": 0.14637035671697618}
+leaky_cv {"own": {"global_median": 0.09737382046502685, "global_gt_0.5": 189, "within_median": -0.0274953026991569, "within_frac_pos": 0.4088855421686747, "within_gt_0.5": 36}, "screened": {"global_median": 0.1508946984330044, "global_gt_0.5": 236, "within_median": 0.026642673815587048, "within_frac_pos": 0.6417168674698795, "within_gt_0.5": 57}, "edge_global": 0.03202704623464858, "edge_within": 0.036587855594506}
+nested_cv {"own": {"global_median": 0.09737382046502685, "global_gt_0.5": 189, "within_median": -0.0274953026991569, "within_frac_pos": 0.4088855421686747, "within_gt_0.5": 36}, "screened": {"global_median": 0.11504271513641534, "global_gt_0.5": 221, "within_median": -0.01659349201276883, "within_frac_pos": 0.440210843373494, "within_gt_0.5": 54}, "edge_global": -0.020874932981460204, "edge_within": -0.023494746161801083}
+lolo {"own": {"global_median": 0.06574179736078495, "global_gt_0.5": 148, "within_median": -0.04809281144217148, "within_frac_pos": 0.3424698795180723, "within_gt_0.5": 28}, "screened": {"global_median": 0.0012171364273874663, "global_gt_0.5": 121, "within_median": -0.14087390623049945, "within_frac_pos": 0.15843373493975904, "within_gt_0.5": 25}, "edge_global": -0.09241172697100897, "edge_within": -0.10665575741735756}
+{'selected': 0.4417022016759829, 'candidates': 0.30300541049715035, 'own': 0.1625535125389403}

@@ -1,0 +1,4 @@
+/scratch/users/xiangz/294Proj/src/train_v4.py:167: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  hist.append({"epoch": ep + 1, "loss": float(o["loss"]), "val_rmse": vr})
+slurmstepd-smaug: error: *** JOB 5454502 ON smaug CANCELLED AT 2026-12-15T23:26:07 ***

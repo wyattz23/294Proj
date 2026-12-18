@@ -1,0 +1,29 @@
+[rank: 0] Seed set to 0
+counts (923, 32620)
+/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/legacy_api_wrap/__init__.py:88: UserWarning: Some cells have zero counts
+  return fn(*args_all, **kw)
+Traceback (most recent call last):
+  File "/scratch/users/xiangz/294Proj/src/s3_scvi.py", line 36, in <module>
+    sc.pp.highly_variable_genes(A, n_top_genes=n_hvg, subset=True, layer=None)
+  File "/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/legacy_api_wrap/__init__.py", line 88, in fn_compatible
+    return fn(*args_all, **kw)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/scanpy/preprocessing/_highly_variable_genes.py", line 723, in highly_variable_genes
+    df = _highly_variable_genes_single_batch(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/scanpy/preprocessing/_highly_variable_genes.py", line 343, in _highly_variable_genes_single_batch
+    df["mean_bin"] = _get_mean_bins(df["means"], flavor, n_bins)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/scanpy/preprocessing/_highly_variable_genes.py", line 382, in _get_mean_bins
+    return pd.cut(means, bins=bins)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/pandas/core/reshape/tile.py", line 257, in cut
+    fac, bins = _bins_to_cuts(
+                ^^^^^^^^^^^^^^
+  File "/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/pandas/core/reshape/tile.py", line 443, in _bins_to_cuts
+    raise ValueError(
+ValueError: Bin edges must be unique: Index([nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan,
+       nan, nan, nan, nan, nan, nan, nan],
+      dtype='float64').
+You can drop duplicate edges by setting the 'duplicates' kwarg
+=== SCVI DONE ===

@@ -1,0 +1,206 @@
+922 lines, 1487 proteins, 16550 edges, 1487 annotated
+rewired 50
+full_923 Lung 167 1345
+full_923 Haematopoietic and Lymphoid 161 1304
+full_923 Central Nervous System 54 1243
+full_923 Skin 54 1261
+full_923 Breast 49 1247
+full_923 Large Intestine 47 1226
+full_923 Bone 41 1240
+full_923 Ovary 41 1205
+full_923 Head and Neck 38 1184
+full_923 Esophagus 35 1202
+full_923 Kidney 33 1174
+full_923 Peripheral Nervous System 30 1215
+full_923 Pancreas 29 1148
+full_923 Stomach 27 1150
+full_923 Soft Tissue 18 1078
+full_923 Bladder 18 1026
+full_923 Thyroid 16 1048
+full_923 Liver 16 1040
+full_923 {
+ "n_pairs": 21336,
+ "n_proteins": 1354,
+ "n_tissues": 18,
+ "base_R2": 0.012732884000235842,
+ "base_r": 0.32938094121599454,
+ "rna": {
+  "gain": 0.0005055390231419197,
+  "ci": [
+   0.00029828791056591845,
+   0.0007308856120148999
+  ],
+  "tissues_pos": 16,
+  "gain_r": 0.0006774837855587157,
+  "null_median": 0.0007748349605677816,
+  "null_max": 0.001019446254402651,
+  "null_min": 0.00048462484309343595,
+  "n_null": 50,
+  "n_null_ge": 48
+ },
+ "same": {
+  "gain": 0.0556752438226999,
+  "ci": [
+   0.04624608018004543,
+   0.06574095132057965
+  ],
+  "tissues_pos": 18,
+  "gain_r": 0.0721837904086448,
+  "null_median": 0.012447826505191419,
+  "null_max": 0.013712682941385609,
+  "null_min": 0.011176984729486868,
+  "n_null": 10,
+  "n_null_ge": 0
+ },
+ "other": {
+  "gain": 0.04801792327375312,
+  "ci": [
+   0.039369480027564845,
+   0.057785237851649365
+  ],
+  "tissues_pos": 18,
+  "gain_r": 0.06276543987292055,
+  "null_median": 0.010538416989911072,
+  "null_max": 0.011645924890568772,
+  "null_min": 0.008902983150772929,
+  "n_null": 10,
+  "n_null_ge": 0
+ }
+}
+ladder_procan Lung 67 1198
+ladder_procan Haematopoietic and Lymphoid 27 1112
+ladder_procan Breast 27 1151
+ladder_procan Large Intestine 24 1135
+ladder_procan Skin 23 1114
+ladder_procan Pancreas 16 1018
+ladder_procan Ovary 12 926
+ladder_procan Esophagus 12 979
+ladder_procan Liver 10 832
+ladder_procan Stomach 10 890
+ladder_procan Kidney 10 823
+ladder_procan Central Nervous System 10 887
+ladder_procan {
+ "n_pairs": 12065,
+ "n_proteins": 1214,
+ "n_tissues": 12,
+ "base_R2": -0.05711143804947685,
+ "base_r": 0.34410359365336857,
+ "rna": {
+  "gain": -0.00045928460101055113,
+  "ci": [
+   -0.0021442248495024572,
+   0.0009580969470858571
+  ],
+  "tissues_pos": 5,
+  "gain_r": 0.00016019383089403588,
+  "null_median": -0.0011031559035709672,
+  "null_max": -0.0002770216815492499,
+  "null_min": -0.0017938264754806487,
+  "n_null": 10,
+  "n_null_ge": 1
+ },
+ "same": {
+  "gain": 0.08216852493178288,
+  "ci": [
+   0.06622652389911511,
+   0.10124678317709156
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.07964575618168164,
+  "null_median": 0.016472251412463734,
+  "null_max": 0.020778008196043765,
+  "null_min": 0.015061677881435878,
+  "n_null": 10,
+  "n_null_ge": 0
+ },
+ "other": {
+  "gain": 0.07646494755649842,
+  "ci": [
+   0.06049264177207602,
+   0.09581130517413972
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.07004543561066148,
+  "null_median": 0.014547375339461537,
+  "null_max": 0.015630288360511394,
+  "null_min": 0.013004084308253455,
+  "n_null": 10,
+  "n_null_ge": 0
+ },
+ "xlab": {
+  "gain": 0.009690809157557406,
+  "ci": [
+   0.006538348575622337,
+   0.013284383827337671
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.007188727582743197,
+  "null_median": 0.009163264823534571,
+  "null_max": 0.010298706677233172,
+  "null_min": 0.007960106554387373,
+  "n_null": 10,
+  "n_null_ge": 1
+ }
+}
+ladder_ccle Lung 67 1396
+ladder_ccle Haematopoietic and Lymphoid 27 1387
+ladder_ccle Breast 27 1380
+ladder_ccle Large Intestine 24 1387
+ladder_ccle Skin 23 1376
+ladder_ccle Pancreas 16 1363
+ladder_ccle Ovary 12 1351
+ladder_ccle Esophagus 12 1349
+ladder_ccle Liver 10 1317
+ladder_ccle Stomach 10 1324
+ladder_ccle Kidney 10 1322
+ladder_ccle Central Nervous System 10 1327
+ladder_ccle {
+ "n_pairs": 16279,
+ "n_proteins": 1400,
+ "n_tissues": 12,
+ "base_R2": 0.03414599894727727,
+ "base_r": 0.4218437940508064,
+ "rna": {
+  "gain": 0.0004020287848266561,
+  "ci": [
+   -0.0006156608114299548,
+   0.001316690952796117
+  ],
+  "tissues_pos": 7,
+  "gain_r": 0.0002831618289743097,
+  "null_median": 8.833557963587359e-05,
+  "null_max": 0.0004011305895624863,
+  "null_min": -8.020576420526375e-05,
+  "n_null": 10,
+  "n_null_ge": 0
+ },
+ "same": {
+  "gain": 0.10567218003474066,
+  "ci": [
+   0.09269525992694516,
+   0.12076243657824587
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.08761170700252803,
+  "null_median": 0.03741021666997038,
+  "null_max": 0.03953161259565017,
+  "null_min": 0.03608775869636775,
+  "n_null": 10,
+  "n_null_ge": 0
+ },
+ "xlab": {
+  "gain": 0.005419563630975455,
+  "ci": [
+   0.002618758030198091,
+   0.008950180881454339
+  ],
+  "tissues_pos": 11,
+  "gain_r": 0.003036562743325897,
+  "null_median": 0.0025409904524289068,
+  "null_max": 0.0030705690709626845,
+  "null_min": 0.0023081497456662096,
+  "n_null": 10,
+  "n_null_ge": 0
+ }
+}
+ALL DONE

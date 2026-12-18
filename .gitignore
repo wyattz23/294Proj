@@ -1,0 +1,59 @@
+# --- Data and generated outputs (multi-GB; regenerate with src/download*.sh and the s*/figures/mktables scripts) ---
+data/
+out/
+
+# --- Secrets: never commit ---
+.env
+.env.*
+*.env
+*.pem
+*.key
+*token*
+*secret*
+.git-credentials
+.netrc
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# --- Model checkpoints and large intermediates ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.h5ad
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.parquet
+*.feather
+*.zip
+*.tar
+*.tar.gz
+*.gz
+checkpoints/
+lightning_logs/
+wandb/
+
+# --- Paper (kept local only) ---
+paper/
+
+# --- Local-only material ---
+overleaf_paper.zip
+CS294 proj.docx
+Proposal_CS294.pdf
+.claude/
+slurm-*.out
+
+# --- Editors / OS ---
+.DS_Store
+.vscode/
+.idea/
+*.swp

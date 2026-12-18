@@ -1,0 +1,163 @@
+replication_new_lines {
+ "n_test": 11,
+ "n_sclc": 34,
+ "n_train": 523,
+ "n_proteins": 5101,
+ "R2": {
+  "full": -0.11186775241523916,
+  "loss_sclc": 0.051748551147838995,
+  "loss_random": 0.00016886855631947917,
+  "excess": 0.051579682591519516,
+  "p": 0.004975124378109453,
+  "loss_nsclc": 0.0010432181460010015
+ },
+ "r": {
+  "full": 0.3687683303356748,
+  "loss_sclc": 0.002082511805833409,
+  "loss_random": 0.00014373434725998072,
+  "excess": 0.0019387774585734284,
+  "p": 0.004975124378109453,
+  "loss_nsclc": 0.0005798750443340994
+ }
+}
+attempt_cohort_lines {
+ "n_test": 19,
+ "n_sclc": 23,
+ "n_train": 369,
+ "n_proteins": 4778,
+ "R2": {
+  "full": 0.05410981874468218,
+  "loss_sclc": 0.01992635637087392,
+  "loss_random": 0.00024262853921891425,
+  "excess": 0.019683727831655007,
+  "p": 0.004975124378109453,
+  "loss_nsclc": null
+ },
+ "r": {
+  "full": 0.4545640961740115,
+  "loss_sclc": 0.009469321001546405,
+  "loss_random": 3.799868384821159e-06,
+  "excess": 0.009465521133161584,
+  "p": 0.004975124378109453,
+  "loss_nsclc": null
+ }
+}
+source Lung
+source Haematopoietic and Lymphoid
+source Central Nervous System
+source Skin
+source Breast
+source Large Intestine
+source Bone
+source Ovary
+source Head and Neck
+source Esophagus
+source Kidney
+source Peripheral Nervous System
+source Pancreas
+source Stomach
+source Soft Tissue
+source Bladder
+{
+ "tissues": [
+  "Lung",
+  "Haematopoietic and Lymphoid",
+  "Central Nervous System",
+  "Skin",
+  "Breast",
+  "Large Intestine",
+  "Bone",
+  "Ovary",
+  "Head and Neck",
+  "Esophagus",
+  "Kidney",
+  "Peripheral Nervous System",
+  "Pancreas",
+  "Stomach",
+  "Soft Tissue",
+  "Bladder"
+ ],
+ "lines_per_source": 15,
+ "repeats": 10,
+ "R2": {
+  "median": -0.15857338588769077,
+  "rna_distance": {
+   "rho": -0.5157260140801969,
+   "p": 0.0001999600079984003
+  },
+  "protein_distance": {
+   "rho": -0.5492012352191253,
+   "p": 0.0001999600079984003
+  },
+  "germ_layer_differs": {
+   "rho": -0.20871428272653425,
+   "p": 0.0065986802639472104
+  },
+  "best_source": {
+   "Lung": -0.0812,
+   "Soft Tissue": -0.114,
+   "Breast": -0.1317,
+   "Bone": -0.1398
+  },
+  "hardest_target": {
+   "Haematopoietic and Lymphoid": -0.5929,
+   "Peripheral Nervous System": -0.4718,
+   "Head and Neck": -0.3835,
+   "Kidney": -0.354
+  }
+ },
+ "r": {
+  "median": 0.2682564748298371,
+  "rna_distance": {
+   "rho": -0.3440514379699079,
+   "p": 0.0001999600079984003
+  },
+  "protein_distance": {
+   "rho": -0.34675803068162875,
+   "p": 0.0001999600079984003
+  },
+  "germ_layer_differs": {
+   "rho": -0.06440523245851798,
+   "p": 0.28334333133373324
+  },
+  "best_source": {
+   "Lung": 0.3156,
+   "Bladder": 0.3139,
+   "Breast": 0.2992,
+   "Stomach": 0.2887
+  },
+  "hardest_target": {
+   "Head and Neck": 0.2159,
+   "Central Nervous System": 0.2457,
+   "Skin": 0.2517,
+   "Esophagus": 0.2544
+  }
+ },
+ "slope": {
+  "median": 0.04416914811920484,
+  "rna_distance": {
+   "rho": -0.3722544176573039,
+   "p": 0.0001999600079984003
+  },
+  "protein_distance": {
+   "rho": -0.36722419231305536,
+   "p": 0.0001999600079984003
+  },
+  "germ_layer_differs": {
+   "rho": -0.07749292675490131,
+   "p": 0.20595880823835233
+  },
+  "best_source": {
+   "Lung": 0.0712,
+   "Bladder": 0.0617,
+   "Breast": 0.0609,
+   "Stomach": 0.0564
+  },
+  "hardest_target": {
+   "Head and Neck": 0.0151,
+   "Kidney": 0.0286,
+   "Haematopoietic and Lymphoid": 0.0316,
+   "Skin": 0.0352
+  }
+ }
+}

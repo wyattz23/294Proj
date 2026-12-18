@@ -1,0 +1,9 @@
+Archive:  rnaseq_merged.zip
+  inflating: rna/rnaseq_merged_rsem_tpm_20260323.csv  
+  inflating: rna/rnaseq_merged_rsem_expected_count_20260323.csv  
+total 171710
+drwxr-xr-x 2 xiangz yss         4 Dec 14 23:59 .
+drwxr-xr-x 4 xiangz yss        11 Dec 14 23:59 ..
+-rw------- 1 xiangz yss 260627745 Jan  1  1980 rnaseq_merged_rsem_expected_count_20260323.csv
+-rw------- 1 xiangz yss 355434794 Jan  1  1980 rnaseq_merged_rsem_tpm_20260323.csv
+EXTRACT_DONE

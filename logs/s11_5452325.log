@@ -1,0 +1,37 @@
+292 lines, 12 folds, 248 lines in folds
+within_procan done
+cross_platform done
+shuffled_procan done
+{
+  "n_lines": 292,
+  "n_rows": 61471,
+  "n_folds": 12,
+  "median": {
+    "within_procan": -0.014156818389892578,
+    "cross_platform": -0.09291791915893555,
+    "shuffled_procan": -0.12483835220336914
+  },
+  "frac_positive": {
+    "within_procan": 0.4704494802427161,
+    "cross_platform": 0.279660327634169,
+    "shuffled_procan": 0.12433505230108506
+  },
+  "tissue_vote": {
+    "within_procan": -0.014306195080280304,
+    "cross_platform": -0.1191879113515218,
+    "shuffled_procan": -0.16028025249640146
+  },
+  "reproducible_only": {
+    "within_procan": 0.0014490485191345215,
+    "cross_platform": -0.10727584362030029,
+    "shuffled_procan": -0.15501421689987183
+  },
+  "reproducible_only_n": 29586,
+  "complex_only": {
+    "within_procan": 0.3075583875179291,
+    "cross_platform": -0.08338969945907593,
+    "shuffled_procan": -0.13861703872680664
+  },
+  "complex_only_n": 2664
+}
+=== S11 DONE ===

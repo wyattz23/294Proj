@@ -1,0 +1,4 @@
+all 4074 {'ms_noise': 0.238, 'rna': 0.162, 'stable': 0.202, 'lab_specific': 0.398, 'stable_low': 0.062, 'ms_rel': 0.762, 'r_cross_lab': 0.395, 'r_resid_cross_lab': 0.251} 0.445 0.635
+corum 1136 {'ms_noise': 0.239, 'rna': 0.132, 'stable': 0.204, 'lab_specific': 0.424, 'stable_low': 0.062, 'ms_rel': 0.761, 'r_cross_lab': 0.356, 'r_resid_cross_lab': 0.244} 0.393 0.704
+other 2938 {'ms_noise': 0.237, 'rna': 0.173, 'stable': 0.201, 'lab_specific': 0.389, 'stable_low': 0.062, 'ms_rel': 0.763, 'r_cross_lab': 0.41, 'r_resid_cross_lab': 0.254} 0.463 0.609
+well_measured 2134 {'ms_noise': 0.081, 'rna': 0.247, 'stable': 0.227, 'lab_specific': 0.445, 'stable_low': 0.079, 'ms_rel': 0.919, 'r_cross_lab': 0.482, 'r_resid_cross_lab': 0.306} 0.52 0.482

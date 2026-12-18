@@ -1,0 +1,8 @@
+device=cuda
+ProCan 948 x 8453, 38.6% missing
+8 lineages with >=40 lines: ['Lung', 'Haematopoietic and Lymphoid', 'Central Nervous System', 'Skin', 'Breast', 'Large Intestine', 'Ovary', 'Bone']
+CCLE (292, 8453), 7541 proteins shared
+
+=== random line split: 759 train / 189 test ===
+  pca      done (4s)
+slurmstepd-luthien: error: *** JOB 5453060 ON luthien CANCELLED AT 2026-12-15T10:37:52 ***

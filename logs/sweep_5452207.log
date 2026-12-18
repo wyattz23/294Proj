@@ -1,0 +1,693 @@
++ source /usr/local/linux/miniforge-3.13/etc/profile.d/conda.sh
+++ export CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ export _CONDA_ROOT=/usr/local/linux/miniforge-3.13
+++ _CONDA_ROOT=/usr/local/linux/miniforge-3.13
+++ '[' -z x ']'
++ conda activate /scratch/users/xiangz/conda/envs/pvae
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate /scratch/users/xiangz/conda/envs/pvae
++ '[' -n '' ']'
++ local ask_conda
+++ PS1=
+++ __conda_exe shell.posix activate /scratch/users/xiangz/conda/envs/pvae
+++ '[' -n '' ']'
+++ /usr/local/linux/miniforge-3.13/bin/conda shell.posix activate /scratch/users/xiangz/conda/envs/pvae
++ ask_conda='. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/selenium-manager_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/proj4-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/libglib_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/geotiff-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/gdal-deactivate.sh"
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(pvae) '\''
+export PATH='\''/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin'\''
+export CONDA_PREFIX='\''/scratch/users/xiangz/conda/envs/pvae'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''pvae'\''
+export CONDA_PROMPT_MODIFIER='\''(pvae) '\''
+export CONDA_PREFIX_1='\''/usr/local/linux/miniforge-3.13'\''
+export CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export _CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/usr/local/linux/miniforge-3.13/bin/python'\''
+export _CONDA_ROOT='\''/usr/local/linux/miniforge-3.13'\'''
++ eval '. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/selenium-manager_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/proj4-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/libglib_deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/geotiff-deactivate.sh"
+. "/usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/gdal-deactivate.sh"
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(pvae) '\''
+export PATH='\''/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin'\''
+export CONDA_PREFIX='\''/scratch/users/xiangz/conda/envs/pvae'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''pvae'\''
+export CONDA_PROMPT_MODIFIER='\''(pvae) '\''
+export CONDA_PREFIX_1='\''/usr/local/linux/miniforge-3.13'\''
+export CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export _CONDA_EXE='\''/usr/local/linux/miniforge-3.13/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/usr/local/linux/miniforge-3.13/bin/python'\''
+export _CONDA_ROOT='\''/usr/local/linux/miniforge-3.13'\'''
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/selenium-manager_deactivate.sh
++++ '[' x ']'
++++ export SE_MANAGER_PATH=/usr/local/linux/miniforge-3.13/bin/selenium-manager
++++ SE_MANAGER_PATH=/usr/local/linux/miniforge-3.13/bin/selenium-manager
++++ unset SE_MANAGER_PATH_CONDA_BACKUP
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/proj4-deactivate.sh
++++ unset PROJ_DATA
++++ unset PROJ_NETWORK
++++ '[' -n '' ']'
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/libglib_deactivate.sh
++++ export GSETTINGS_SCHEMA_DIR=
++++ GSETTINGS_SCHEMA_DIR=
++++ unset GSETTINGS_SCHEMA_DIR_CONDA_BACKUP
++++ '[' -z ']'
++++ unset GSETTINGS_SCHEMA_DIR
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/geotiff-deactivate.sh
++++ unset GEOTIFF_CSV
++++ '[' -n '' ']'
+++ . /usr/local/linux/miniforge-3.13/etc/conda/deactivate.d/gdal-deactivate.sh
++++ unset GDAL_DATA
++++ '[' -n '' ']'
++++ unset GDAL_DRIVER_PATH
++++ '[' -n '' ']'
++++ unset CPL_ZIP_ENCODING
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ PS1='(pvae) '
+++ export PATH=/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin
+++ PATH=/accounts/projects/yss/xiangz/.claude/rm-guard/b70d26dbb72d2f2df8eb87cd896ad0b3:/accounts/projects/yss/xiangz/.local/bin:/scratch/users/xiangz/conda/envs/pvae/bin:/usr/local/linux/miniforge-3.13/condabin:/accounts/projects/yss/xiangz/.local/bin:/usr/local/linux/julia-1.10.4/bin:/usr/local/linux/miniforge-3.13/bin:/accounts/projects/yss/xiangz/bin:/usr/local/linux/bin:/usr/local/bin:/usr/bin:/usr/sbin:/usr/lib/rstudio-server/bin
+++ export CONDA_PREFIX=/scratch/users/xiangz/conda/envs/pvae
+++ CONDA_PREFIX=/scratch/users/xiangz/conda/envs/pvae
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=pvae
+++ CONDA_DEFAULT_ENV=pvae
+++ export 'CONDA_PROMPT_MODIFIER=(pvae) '
+++ CONDA_PROMPT_MODIFIER='(pvae) '
+++ export CONDA_PREFIX_1=/usr/local/linux/miniforge-3.13
+++ CONDA_PREFIX_1=/usr/local/linux/miniforge-3.13
+++ export CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ _CONDA_EXE=/usr/local/linux/miniforge-3.13/bin/conda
+++ export CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ CONDA_PYTHON_EXE=/usr/local/linux/miniforge-3.13/bin/python
+++ export _CONDA_ROOT=/usr/local/linux/miniforge-3.13
+++ _CONDA_ROOT=/usr/local/linux/miniforge-3.13
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /scratch/users/xiangz/294Proj
++ python -c 'import torch;print('\''CUDA'\'',torch.cuda.is_available(),torch.cuda.get_device_name(0))'
+CUDA True NVIDIA A100 80GB PCIe
++ EP=3000
++ run nb --likelihood nb --detection none
++ echo '=== nb ==='
+=== nb ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood nb --detection none --name nb
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 16985.6 val 17086.4
+ep 400 train 16156.2 val 16614.4
+ep 600 train 15608.5 val 16471.9
+ep 800 train 15190.2 val 16430.0
+ep 1000 train 14840.5 val 16464.0
+early stop at epoch 1080
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "nb",
+    "likelihood": "nb",
+    "decoder": "mlp",
+    "detection": "none",
+    "no_mask_input": false,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.918543295065562,
+  "val": {
+    "loss": 16426.666015625,
+    "ll_obs": -16400.859375,
+    "kl": 25.806396484375,
+    "det": 0.0,
+    "rmse": 0.8706621527671814,
+    "pearson": 0.895626425743103,
+    "n_entries": 48698
+  },
+  "test": {
+    "loss": 16545.009765625,
+    "ll_obs": -16519.234375,
+    "kl": 25.773731231689453,
+    "det": 0.0,
+    "rmse": 0.8703973293304443,
+    "pearson": 0.8957931399345398,
+    "n_entries": 73734
+  },
+  "train_entries": {
+    "loss": 14903.634765625,
+    "ll_obs": -14876.1494140625,
+    "kl": 27.485055923461914,
+    "det": 0.0,
+    "rmse": 0.8666195273399353,
+    "pearson": 0.8966570496559143,
+    "n_entries": 369420
+  }
+}
++ run gauss_nodet --likelihood gaussian --detection none --no_mask_input
++ echo '=== gauss_nodet ==='
+=== gauss_nodet ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood gaussian --detection none --no_mask_input --name gauss_nodet
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 3836.6 val 6890.2
+early stop at epoch 240
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "gauss_nodet",
+    "likelihood": "gaussian",
+    "decoder": "mlp",
+    "detection": "none",
+    "no_mask_input": true,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.15585065285364788,
+  "val": {
+    "loss": 5770.486328125,
+    "ll_obs": -5691.66357421875,
+    "kl": 78.82278442382812,
+    "det": 0.0,
+    "rmse": 0.826042890548706,
+    "pearson": 0.5672531723976135,
+    "n_entries": 48698,
+    "loglik_per_entry": -1.2216119766235352
+  },
+  "test": {
+    "loss": 5787.8115234375,
+    "ll_obs": -5707.39501953125,
+    "kl": 80.41618347167969,
+    "det": 0.0,
+    "rmse": 0.8181633949279785,
+    "pearson": 0.5587871074676514,
+    "n_entries": 73734,
+    "loglik_per_entry": -1.209079623222351
+  },
+  "train_entries": {
+    "loss": 5262.93701171875,
+    "ll_obs": -5178.80224609375,
+    "kl": 84.13461303710938,
+    "det": 0.0,
+    "rmse": 0.8324697017669678,
+    "pearson": 0.5665166974067688,
+    "n_entries": 369420,
+    "loglik_per_entry": -1.2296489477157593
+  }
+}
++ run gauss_mask --likelihood gaussian --detection none
++ echo '=== gauss_mask ==='
+=== gauss_mask ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood gaussian --detection none --name gauss_mask
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 4284.6 val 6495.4
+early stop at epoch 270
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "gauss_mask",
+    "likelihood": "gaussian",
+    "decoder": "mlp",
+    "detection": "none",
+    "no_mask_input": false,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.19055540561676027,
+  "val": {
+    "loss": 5756.654296875,
+    "ll_obs": -5687.9716796875,
+    "kl": 68.68317413330078,
+    "det": 0.0,
+    "rmse": 0.8332797884941101,
+    "pearson": 0.5545828342437744,
+    "n_entries": 48698,
+    "loglik_per_entry": -1.2205160856246948
+  },
+  "test": {
+    "loss": 5769.56787109375,
+    "ll_obs": -5700.83154296875,
+    "kl": 68.73602294921875,
+    "det": 0.0,
+    "rmse": 0.8261732459068298,
+    "pearson": 0.5439319610595703,
+    "n_entries": 73734,
+    "loglik_per_entry": -1.2091680765151978
+  },
+  "train_entries": {
+    "loss": 5245.60546875,
+    "ll_obs": -5173.57958984375,
+    "kl": 72.02574920654297,
+    "det": 0.0,
+    "rmse": 0.8398616313934326,
+    "pearson": 0.555526852607727,
+    "n_entries": 369420,
+    "loglik_per_entry": -1.2272729873657227
+  }
+}
++ run gauss_det --likelihood gaussian --detection selfmask
++ echo '=== gauss_det ==='
+=== gauss_det ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood gaussian --detection selfmask --name gauss_det
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 8316.6 val 10623.4
+early stop at epoch 300
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "gauss_det",
+    "likelihood": "gaussian",
+    "decoder": "mlp",
+    "detection": "selfmask",
+    "no_mask_input": false,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.264159631729126,
+  "val": {
+    "loss": 10283.5185546875,
+    "ll_obs": -6058.4375,
+    "kl": 68.88674926757812,
+    "det": -4156.19384765625,
+    "rmse": 0.9010294675827026,
+    "pearson": 0.5139103531837463,
+    "n_entries": 48698,
+    "loglik_per_entry": -1.2969352006912231
+  },
+  "test": {
+    "loss": 10286.0576171875,
+    "ll_obs": -6067.43408203125,
+    "kl": 70.16674041748047,
+    "det": -4148.45703125,
+    "rmse": 0.8933514356613159,
+    "pearson": 0.5059735178947449,
+    "n_entries": 73734,
+    "loglik_per_entry": -1.2837077379226685
+  },
+  "train_entries": {
+    "loss": 9350.671875,
+    "ll_obs": -5144.78955078125,
+    "kl": 74.0917739868164,
+    "det": -4131.79052734375,
+    "rmse": 0.9084968566894531,
+    "pearson": 0.5207427144050598,
+    "n_entries": 369420,
+    "loglik_per_entry": -1.3024022579193115
+  }
+}
++ run t_nodet --likelihood studentt --detection none
++ echo '=== t_nodet ==='
+=== t_nodet ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood studentt --detection none --name t_nodet
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 4165.1 val 6128.1
+early stop at epoch 280
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "t_nodet",
+    "likelihood": "studentt",
+    "decoder": "mlp",
+    "detection": "none",
+    "no_mask_input": false,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.27399041255315143,
+  "val": {
+    "loss": 5571.84765625,
+    "ll_obs": -5503.673828125,
+    "kl": 68.17366790771484,
+    "det": 0.0,
+    "rmse": 0.8307809233665466,
+    "pearson": 0.5604649782180786,
+    "n_entries": 48698,
+    "loglik_per_entry": -1.1795340776443481
+  },
+  "test": {
+    "loss": 5594.88818359375,
+    "ll_obs": -5526.27978515625,
+    "kl": 68.6076889038086,
+    "det": 0.0,
+    "rmse": 0.8239195346832275,
+    "pearson": 0.5503720641136169,
+    "n_entries": 73734,
+    "loglik_per_entry": -1.175958514213562
+  },
+  "train_entries": {
+    "loss": 5060.96484375,
+    "ll_obs": -4989.31787109375,
+    "kl": 71.64717864990234,
+    "det": 0.0,
+    "rmse": 0.8375197649002075,
+    "pearson": 0.5612992644309998,
+    "n_entries": 369420,
+    "loglik_per_entry": -1.1856902837753296
+  }
+}
++ run t_det --likelihood studentt --detection selfmask
++ echo '=== t_det ==='
+=== t_det ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood studentt --detection selfmask --name t_det
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 8323.3 val 10256.3
+early stop at epoch 330
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "t_det",
+    "likelihood": "studentt",
+    "decoder": "mlp",
+    "detection": "selfmask",
+    "no_mask_input": false,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.4187527219454447,
+  "val": {
+    "loss": 10106.673828125,
+    "ll_obs": -5987.2099609375,
+    "kl": 68.47848510742188,
+    "det": -4050.9853515625,
+    "rmse": 0.937386155128479,
+    "pearson": 0.4910488724708557,
+    "n_entries": 48698,
+    "loglik_per_entry": -1.2840598821640015
+  },
+  "test": {
+    "loss": 10103.8681640625,
+    "ll_obs": -5990.87255859375,
+    "kl": 69.14315795898438,
+    "det": -4043.85302734375,
+    "rmse": 0.9263586401939392,
+    "pearson": 0.4854932427406311,
+    "n_entries": 73734,
+    "loglik_per_entry": -1.2750470638275146
+  },
+  "train_entries": {
+    "loss": 8903.2880859375,
+    "ll_obs": -4822.0166015625,
+    "kl": 73.89913940429688,
+    "det": -4007.371826171875,
+    "rmse": 0.9355554580688477,
+    "pearson": 0.5061028599739075,
+    "n_entries": 369420,
+    "loglik_per_entry": -1.271087884902954
+  }
+}
++ run t_det_linear --likelihood studentt --detection selfmask --decoder linear
++ echo '=== t_det_linear ==='
+=== t_det_linear ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood studentt --detection selfmask --decoder linear --name t_det_linear
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 9062.6 val 9315.7
+ep 400 train 8565.2 val 8990.2
+ep 600 train 8502.1 val 8951.5
+ep 800 train 8481.0 val 8955.1
+ep 1000 train 8468.4 val 8946.9
+early stop at epoch 1070
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "t_det_linear",
+    "likelihood": "studentt",
+    "decoder": "linear",
+    "detection": "selfmask",
+    "no_mask_input": false,
+    "latent": 32,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 1.1010005275408428,
+  "val": {
+    "loss": 8946.173828125,
+    "ll_obs": -5379.01513671875,
+    "kl": 80.58583068847656,
+    "det": -3486.57275390625,
+    "rmse": 0.8297295570373535,
+    "pearson": 0.5757173895835876,
+    "n_entries": 48698,
+    "loglik_per_entry": -1.1573374271392822
+  },
+  "test": {
+    "loss": 8913.607421875,
+    "ll_obs": -5352.0947265625,
+    "kl": 80.49634552001953,
+    "det": -3481.01611328125,
+    "rmse": 0.8207839131355286,
+    "pearson": 0.5699878334999084,
+    "n_entries": 73734,
+    "loglik_per_entry": -1.14159095287323
+  },
+  "train_entries": {
+    "loss": 8436.775390625,
+    "ll_obs": -4905.55810546875,
+    "kl": 86.72016906738281,
+    "det": -3444.49755859375,
+    "rmse": 0.8498960733413696,
+    "pearson": 0.5730471014976501,
+    "n_entries": 369420,
+    "loglik_per_entry": -1.1692863702774048
+  }
+}
++ for L in 8 16 32 64 128
++ run lat8 --likelihood studentt --detection selfmask --latent 8
++ echo '=== lat8 ==='
+=== lat8 ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood studentt --detection selfmask --latent 8 --name lat8
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 8396.3 val 10217.1
+early stop at epoch 330
+{
+  "config": {
+    "data": "out/s1",
+    "outdir": "out/s2",
+    "name": "lat8",
+    "likelihood": "studentt",
+    "decoder": "mlp",
+    "detection": "selfmask",
+    "no_mask_input": false,
+    "latent": 8,
+    "hidden": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "beta": 1.0,
+    "lam_det": 1.0,
+    "epochs": 3000,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "patience": 200,
+    "seed": 0,
+    "min_det": 0.0
+  },
+  "device": "cuda",
+  "n_genes": 8453,
+  "n_train_lines": 712,
+  "n_val_lines": 94,
+  "n_test_lines": 142,
+  "n_held_entries": 491852,
+  "minutes": 0.42553314367930095,
+  "val": {
+    "loss": 10119.4580078125,
+    "ll_obs": -6037.7763671875,
+    "kl": 29.987178802490234,
+    "det": -4051.694580078125,
+    "rmse": 0.9447793364524841,
+    "pearson": 0.4853042960166931,
+    "n_entries": 48698,
+    "loglik_per_entry": -1.2939969301223755
+  },
+  "test": {
+    "loss": 10130.2421875,
+    "ll_obs": -6063.259765625,
+    "kl": 30.127792358398438,
+    "det": -4036.854736328125,
+    "rmse": 0.9395363330841064,
+    "pearson": 0.47674664855003357,
+    "n_entries": 73734,
+    "loglik_per_entry": -1.2898204326629639
+  },
+  "train_entries": {
+    "loss": 8886.888671875,
+    "ll_obs": -4852.27392578125,
+    "kl": 32.1655387878418,
+    "det": -4002.449462890625,
+    "rmse": 0.9471549391746521,
+    "pearson": 0.49918681383132935,
+    "n_entries": 369420,
+    "loglik_per_entry": -1.284467339515686
+  }
+}
++ for L in 8 16 32 64 128
++ run lat16 --likelihood studentt --detection selfmask --latent 16
++ echo '=== lat16 ==='
+=== lat16 ===
++ python -I src/train_protvae.py --outdir out/s2 --epochs 3000 --likelihood studentt --detection selfmask --latent 16 --name lat16
+/scratch/users/xiangz/294Proj/src/train_protvae.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  opt.step(); tot += float(o["loss"]) * len(b)
+ep 200 train 8360.8 val 10176.4
+slurmstepd-luthien: error: *** JOB 5452207 ON luthien CANCELLED AT 2026-12-15T00:20:57 ***

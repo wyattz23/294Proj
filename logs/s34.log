@@ -1,0 +1,49 @@
+/scratch/users/xiangz/conda/envs/pvae/lib/python3.11/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+finite genes 32498
+technical covariates: (922, 4)
+tissue Lung done
+tissue Haematopoietic and Lymphoid done
+tissue Central Nervous System done
+tissue Skin done
+tissue Breast done
+tissue Large Intestine done
+tissue Bone done
+tissue Ovary done
+tissue Head and Neck done
+tissue Esophagus done
+tissue Kidney done
+tissue Peripheral Nervous System done
+tissue Pancreas done
+tissue Stomach done
+tissue Soft Tissue done
+tissue Bladder done
+tissue Thyroid done
+tissue Liver done
+{
+ "n": 110094,
+ "technical": {
+  "median": -0.038890838623046875,
+  "frac_positive": 0.404054716878304,
+  "n": 110094,
+  "tissue_vote": -0.05099970267878638
+ },
+ "technical_plus_rnapc": {
+  "median": 0.02213674783706665,
+  "frac_positive": 0.5503933002706778,
+  "n": 110094,
+  "tissue_vote": 0.02453447547223833
+ },
+ "own_rna": {
+  "median": -0.015514492988586426,
+  "frac_positive": 0.4530619678550289,
+  "n": 109815,
+  "tissue_vote": -0.02788312898741828
+ },
+ "own_rna_plus_technical": {
+  "median": 0.06748580932617188,
+  "frac_positive": 0.6080772207804034,
+  "n": 109815,
+  "tissue_vote": 0.0666371997859743
+ }
+}

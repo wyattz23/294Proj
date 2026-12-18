@@ -1,0 +1,196 @@
+=== seed=0 latent=8 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.587        0.597                      0.552                     0.194
+gauss                   0.553        0.520                      0.388                     0.131
+nb                      0.574        0.540                      0.133                    -0.023
+pca                     0.573        0.574                      0.575                     0.433
+pca_oracle_ccle           NaN          NaN                      0.684                     0.081
+t                       0.564        0.524                      0.406                     0.138
+t_det                   0.614        0.565                      0.479                     0.203
+
+wrote out/s17/seed0_lat8/ood_results.csv and out/s17/seed0_lat8/s15_report.json
+=== seed=0 latent=16 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.604        0.615                      0.576                     0.233
+gauss                   0.569        0.533                      0.413                     0.116
+nb                      0.578        0.556                      0.378                     0.195
+pca                     0.598        0.599                      0.611                     0.422
+pca_oracle_ccle           NaN          NaN                      0.699                     0.023
+t                       0.576        0.547                      0.429                     0.124
+t_det                   0.626        0.576                      0.504                     0.238
+
+wrote out/s17/seed0_lat16/ood_results.csv and out/s17/seed0_lat16/s15_report.json
+=== seed=0 latent=32 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.618        0.627                      0.578                     0.231
+gauss                   0.572        0.541                      0.421                     0.133
+nb                      0.584        0.557                      0.389                     0.080
+pca                     0.619        0.623                      0.638                     0.408
+pca_oracle_ccle           NaN          NaN                      0.693                    -0.018
+t                       0.584        0.552                      0.428                     0.140
+t_det                   0.626        0.586                      0.513                     0.180
+
+wrote out/s17/seed0_lat32/ood_results.csv and out/s17/seed0_lat32/s15_report.json
+=== seed=0 latent=64 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.630        0.649                      0.610                     0.244
+gauss                   0.572        0.539                      0.415                     0.101
+nb                      0.578        0.555                      0.358                     0.019
+pca                     0.617        0.641                      0.659                     0.374
+pca_oracle_ccle           NaN          NaN                      0.649                    -0.056
+t                       0.575        0.546                      0.429                     0.148
+t_det                   0.624        0.581                      0.495                     0.192
+
+wrote out/s17/seed0_lat64/ood_results.csv and out/s17/seed0_lat64/s15_report.json
+=== seed=0 latent=128 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.639        0.661                      0.633                     0.266
+gauss                   0.560        0.536                      0.406                     0.117
+nb                      0.582        0.559                      0.330                     0.065
+pca                     0.580        0.648                      0.670                     0.335
+pca_oracle_ccle           NaN          NaN                      0.534                    -0.092
+t                       0.573        0.541                      0.420                     0.128
+t_det                   0.620        0.577                      0.502                     0.213
+
+wrote out/s17/seed0_lat128/ood_results.csv and out/s17/seed0_lat128/s15_report.json
+=== seed=1 latent=8 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.575        0.611                      0.547                     0.107
+gauss                   0.553        0.533                      0.391                     0.143
+nb                      0.571        0.554                      0.358                     0.199
+pca                     0.574        0.590                      0.573                     0.424
+pca_oracle_ccle           NaN          NaN                      0.681                     0.084
+t                       0.563        0.539                      0.394                     0.138
+t_det                   0.612        0.578                      0.481                     0.225
+
+wrote out/s17/seed1_lat8/ood_results.csv and out/s17/seed1_lat8/s15_report.json
+=== seed=1 latent=16 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.607        0.632                      0.570                     0.217
+gauss                   0.574        0.542                      0.407                     0.119
+nb                      0.578        0.559                      0.392                     0.258
+pca                     0.603        0.617                      0.612                     0.419
+pca_oracle_ccle           NaN          NaN                      0.699                     0.021
+t                       0.580        0.554                      0.417                     0.092
+t_det                   0.626        0.590                      0.499                     0.172
+
+wrote out/s17/seed1_lat16/ood_results.csv and out/s17/seed1_lat16/s15_report.json
+=== seed=1 latent=32 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.618        0.646                      0.582                     0.289
+gauss                   0.578        0.559                      0.417                     0.132
+nb                      0.576        0.574                      0.390                     0.244
+pca                     0.616        0.640                      0.637                     0.409
+pca_oracle_ccle           NaN          NaN                      0.692                    -0.019
+t                       0.584        0.564                      0.413                     0.147
+t_det                   0.632        0.594                      0.501                     0.211
+
+wrote out/s17/seed1_lat32/ood_results.csv and out/s17/seed1_lat32/s15_report.json
+=== seed=1 latent=64 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.629        0.662                      0.604                     0.240
+gauss                   0.575        0.554                      0.410                     0.093
+nb                      0.580        0.575                      0.397                     0.220
+pca                     0.615        0.658                      0.653                     0.377
+pca_oracle_ccle           NaN          NaN                      0.655                    -0.058
+t                       0.577        0.557                      0.413                     0.141
+t_det                   0.627        0.596                      0.505                     0.198
+
+wrote out/s17/seed1_lat64/ood_results.csv and out/s17/seed1_lat64/s15_report.json
+=== seed=1 latent=128 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.637        0.674                      0.629                     0.257
+gauss                   0.564        0.548                      0.395                     0.123
+nb                      0.575        0.575                      0.391                     0.231
+pca                     0.576        0.666                      0.669                     0.335
+pca_oracle_ccle           NaN          NaN                      0.540                    -0.094
+t                       0.571        0.551                      0.411                     0.155
+t_det                   0.622        0.588                      0.497                     0.205
+
+wrote out/s17/seed1_lat128/ood_results.csv and out/s17/seed1_lat128/s15_report.json
+=== seed=2 latent=8 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.587        0.599                      0.553                     0.253
+gauss                   0.562        0.518                      0.390                     0.150
+nb                      0.584        0.548                      0.339                     0.191
+pca                     0.583        0.572                      0.564                     0.422
+pca_oracle_ccle           NaN          NaN                      0.681                     0.080
+t                       0.564        0.519                      0.392                     0.147
+t_det                   0.617        0.570                      0.489                     0.210
+
+wrote out/s17/seed2_lat8/ood_results.csv and out/s17/seed2_lat8/s15_report.json
+=== seed=2 latent=16 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.607        0.617                      0.569                     0.310
+gauss                   0.575        0.539                      0.419                     0.145
+nb                      0.586        0.551                      0.382                     0.215
+pca                     0.611        0.603                      0.603                     0.414
+pca_oracle_ccle           NaN          NaN                      0.695                     0.030
+t                       0.581        0.543                      0.424                     0.139
+t_det                   0.632        0.579                      0.509                     0.208
+
+wrote out/s17/seed2_lat16/ood_results.csv and out/s17/seed2_lat16/s15_report.json
+=== seed=2 latent=32 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.621        0.631                      0.589                     0.282
+gauss                   0.574        0.539                      0.423                     0.142
+nb                      0.582        0.547                      0.363                     0.206
+pca                     0.625        0.630                      0.631                     0.400
+pca_oracle_ccle           NaN          NaN                      0.689                    -0.017
+t                       0.582        0.548                      0.429                     0.142
+t_det                   0.630        0.586                      0.513                     0.178
+
+wrote out/s17/seed2_lat32/ood_results.csv and out/s17/seed2_lat32/s15_report.json
+=== seed=2 latent=64 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.629        0.654                      0.606                     0.287
+gauss                   0.565        0.537                      0.424                     0.134
+nb                      0.590        0.556                      0.403                     0.191
+pca                     0.621        0.646                      0.653                     0.372
+pca_oracle_ccle           NaN          NaN                      0.649                    -0.050
+t                       0.581        0.549                      0.428                     0.153
+t_det                   0.624        0.583                      0.508                     0.206
+
+wrote out/s17/seed2_lat64/ood_results.csv and out/s17/seed2_lat64/s15_report.json
+=== seed=2 latent=128 ===
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.635        0.664                      0.633                     0.265
+gauss                   0.572        0.537                      0.411                     0.160
+nb                      0.583        0.554                      0.385                     0.032
+pca                     0.579        0.650                      0.665                     0.331
+pca_oracle_ccle           NaN          NaN                      0.529                    -0.088
+t                       0.575        0.541                      0.413                     0.157
+t_det                   0.622        0.580                      0.501                     0.222
+
+wrote out/s17/seed2_lat128/ood_results.csv and out/s17/seed2_lat128/s15_report.json
+=== S17 DONE ===

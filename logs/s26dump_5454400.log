@@ -1,0 +1,46 @@
+device=cuda
+ProCan 948 x 8453, 38.6% missing
+2 lineages with >=100 lines: ['Lung', 'Haematopoietic and Lymphoid']
+CCLE (292, 8453), 7541 proteins shared
+
+=== random line split: 759 train / 189 test ===
+  pca      done (11s)
+/scratch/users/xiangz/294Proj/src/s15_ood.py:233: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  v = float(o["loss"])
+  nb       done (16s)
+  gauss    done (14s)
+  t        done (13s)
+  t_det    done (35s)
+  free_t   done (17s)
+
+=== hold out lineage Lung: 167 lines ===
+  pca      done (3s)
+  t_det    done (33s)
+  free_t   done (11s)
+
+=== hold out lineage Haematopoietic and Lymphoid: 161 lines ===
+  pca      done (3s)
+  t_det    done (33s)
+  free_t   done (10s)
+
+=== median per-protein r, common protein set ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.618        0.627                      0.578                     0.231
+gauss                   0.572        0.541                      0.421                     0.133
+nb                      0.584        0.557                      0.389                     0.080
+pca                     0.619        0.623                      0.638                     0.408
+pca_oracle_ccle           NaN          NaN                      0.693                    -0.018
+t                       0.584        0.552                      0.428                     0.140
+t_det                   0.626        0.586                      0.513                     0.180
+
+=== leave-one-lineage-out (median over lineages) ===
+        prot_r_common  all_rmse  line_r_median
+model                                         
+free_t          0.494     1.408          0.404
+pca             0.500     1.580          0.530
+t_det           0.419     1.413          0.372
+
+wrote out/s26/ood_results.csv and out/s26/s15_report.json
+=== EXIT 0 ===

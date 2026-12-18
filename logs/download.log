@@ -1,0 +1,26 @@
+GET procan_proteomics.zip <- https://cog.sanger.ac.uk/cmp/download/Proteomics_20250211.zip
+OK procan_proteomics.zip 512
+GET rnaseq_merged.zip <- https://cog.sanger.ac.uk/cmp/download/rnaseq_merged_20260323.zip
+OK rnaseq_merged.zip 1.1G
+GET model_list.csv <- https://cog.sanger.ac.uk/cmp/download/model_list_20261013.csv
+OK model_list.csv 512
+GET gene_identifiers.csv <- https://cog.sanger.ac.uk/cmp/download/gene_identifiers_20241212.csv
+OK gene_identifiers.csv 512
+GET growth_rate.csv <- https://cog.sanger.ac.uk/cmp/download/growth_rate_20220907.csv
+OK growth_rate.csv 512
+GET cnv_summary.csv.gz <- https://cog.sanger.ac.uk/cmp/download/cnv_summary_latest.csv.gz
+OK cnv_summary.csv.gz 512
+GET ccle_protein_quant.csv.gz <- https://gygi.hms.harvard.edu/data/ccle/protein_quant_current_normalized.csv.gz
+OK ccle_protein_quant.csv.gz 512
+=== DONE ===
+total 1392057
+drwxr-xr-x 3 xiangz yss         10 Dec 14 23:57 .
+drwxr-xr-x 4 xiangz yss          4 Dec 14 23:53 ..
+-rw-r--r-- 1 xiangz yss   30916232 Dec 14 23:57 ccle_protein_quant.csv.gz
+-rw-r--r-- 1 xiangz yss    8846400 Dec 14 23:57 cnv_summary.csv.gz
+-rw-r--r-- 1 xiangz yss    3873087 Dec 14 23:57 gene_identifiers.csv
+-rw-r--r-- 1 xiangz yss      41938 Dec 14 23:57 growth_rate.csv
+-rw-r--r-- 1 xiangz yss     953924 Dec 14 23:57 model_list.csv
+drwxr-xr-x 2 xiangz yss          5 Dec 14 23:56 procan
+-rw-r--r-- 1 xiangz yss  132153900 Dec 14 23:53 procan_proteomics.zip
+-rw-r--r-- 1 xiangz yss 1291769946 Dec 14 23:57 rnaseq_merged.zip

@@ -1,0 +1,41 @@
+device=cuda
+ProCan 948 x 8453, 38.6% missing
+8 lineages with >=40 lines: ['Lung', 'Haematopoietic and Lymphoid', 'Central Nervous System', 'Skin', 'Breast', 'Large Intestine', 'Ovary', 'Bone']
+CCLE (292, 8453), 7541 proteins shared
+
+=== random line split: 759 train / 189 test ===
+  pca      done (7s)
+/scratch/users/xiangz/294Proj/src/s15_ood.py:209: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  v = float(o["loss"])
+  nb       done (3s)
+  gauss    done (2s)
+  t        done (2s)
+  t_det    done (2s)
+  free_t   done (2s)
+
+=== hold out lineage Lung: 167 lines ===
+  pca      done (2s)
+  t_det    done (2s)
+  free_t   done (1s)
+
+=== pooled r on target entries ===
+level            L0_new_entry  L1_new_line  L3_new_platform_recentred  L3_new_platform_zeroshot
+model                                                                                          
+free_t                  0.039        0.299                      0.193                    -0.300
+gauss                   0.395        0.399                      0.278                     0.002
+nb                      0.357        0.358                      0.053                     0.010
+pca                     0.555        0.565                      0.441                     0.666
+pca_oracle_ccle           NaN          NaN                      0.545                     0.817
+t                       0.399        0.404                      0.282                     0.015
+t_det                   0.333        0.320                      0.170                    -0.285
+
+=== leave-one-lineage-out (median over lineages) ===
+        all_r  all_rmse  line_r_median
+model                                 
+free_t  0.241     1.425          0.179
+pca     0.542     1.454          0.490
+t_det   0.264     1.390          0.185
+
+wrote out/s15_smoke/ood_results.csv and out/s15_smoke/s15_report.json
+=== S15 DONE ===

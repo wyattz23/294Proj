@@ -1,0 +1,35 @@
+948 proteomics lines
+counts (1898, 41145)
+923 of 1898 RNA lines have proteomics
+after gene filter (923, 32620)
+{
+  "n_lines": 923,
+  "n_genes": 32620,
+  "source_counts": {
+    "Broad": 534,
+    "Sanger": 389
+  },
+  "lib_size_median": NaN,
+  "tissue_counts": {
+    "Lung": 167,
+    "Haematopoietic and Lymphoid": 161,
+    "Central Nervous System": 54,
+    "Skin": 54,
+    "Breast": 49,
+    "Large Intestine": 47,
+    "Bone": 41,
+    "Ovary": 41,
+    "Head and Neck": 38,
+    "Esophagus": 35,
+    "Kidney": 33,
+    "Pancreas": 30,
+    "Peripheral Nervous System": 30,
+    "Stomach": 27,
+    "Soft Tissue": 18,
+    "Bladder": 18,
+    "Thyroid": 16,
+    "Liver": 16,
+    "Cervix": 13,
+    "Endometrium": 11
+  }
+}

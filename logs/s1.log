@@ -1,0 +1,98 @@
+matrix 948 lines x 8453 proteins, missing 0.386
+value range -5.444587707519531 15.652688980102539 frac<0 0.013954392406012943
+mean-sd spearman: log -0.171 linear 0.937 ; loglog var~mean slope 2.01
+per-protein skew med -0.48  excess kurt med 0.92  shapiro reject 0.86
+detection vs abundance spearman 0.715
+PCs for 50%/80% var: 99 / 444
+{
+  "shape": {
+    "lines": 948,
+    "proteins": 8453
+  },
+  "missing_frac": 0.38621608886266634,
+  "values": {
+    "min": -5.444587707519531,
+    "max": 15.652688980102539,
+    "mean": 3.694309949874878,
+    "sd": 1.9315228462219238,
+    "skew": 0.6275233030319214,
+    "kurtosis_excess": 0.8915841579437256,
+    "q": {
+      "0.1": -1.8082096576690674,
+      "1": -0.23284485936164856,
+      "5": 0.9475957751274109,
+      "25": 2.397213935852051,
+      "50": 3.440030813217163,
+      "75": 4.798175811767578,
+      "95": 7.273649215698242,
+      "99": 9.090657234191895,
+      "99.9": 11.395034790039062
+    },
+    "n_negative": 68635,
+    "frac_negative": 0.013954392406012943
+  },
+  "mean_variance": {
+    "spearman_mean_sd_log_scale": -0.1713465929178774,
+    "spearman_mean_sd_linear_scale": 0.9365582325898664,
+    "loglog_slope_var_vs_mean_linear": 2.0087130792508314,
+    "cv_linear_median": 0.6091644167900085,
+    "cv_linear_iqr": [
+      0.49465176463127136,
+      0.8045397996902466
+    ],
+    "sd_log_median": 0.8974478244781494,
+    "sd_log_iqr": [
+      0.7513986229896545,
+      1.0824551582336426
+    ],
+    "n_proteins_used": 7880
+  },
+  "per_protein_shape": {
+    "skew_median": -0.47776132822036743,
+    "skew_iqr": [
+      -0.7588765472173691,
+      -0.1944112665951252
+    ],
+    "excess_kurtosis_median": 0.9182008504867554,
+    "excess_kurtosis_iqr": [
+      0.35841435194015503,
+      1.6820154190063477
+    ],
+    "frac_excess_kurtosis_gt_1": 0.46890862944162437,
+    "shapiro_frac_reject_0.05": 0.8554568527918782,
+    "shapiro_frac_reject_bonf": 0.5445431472081218
+  },
+  "mnar_protein_level": {
+    "spearman_detection_vs_mean_abundance": 0.7150231897081166,
+    "detection_median": 0.6835443037974683,
+    "frac_proteins_fully_observed": 0.09724358216017982,
+    "frac_proteins_det_lt_0.5": 0.38932923222524546,
+    "logit_slope_per_sd_abundance": 2.236342523095858
+  },
+  "mnar_line_level": {
+    "spearman_line_detection_vs_line_median": -0.5238164482732475,
+    "line_detection_median": 0.6174730864781734
+  },
+  "censoring": {
+    "mean_abundance_high_detection": 4.806736469268799,
+    "mean_abundance_mid_detection": 2.4589085578918457,
+    "skew_high_detection": -0.44710788130760193,
+    "skew_mid_detection": -0.5388685166835785
+  },
+  "spectrum": {
+    "var_explained_pc1_10": [
+      0.12515176832675934,
+      0.049218371510505676,
+      0.027173960581421852,
+      0.021362146362662315,
+      0.017595481127500534,
+      0.014110174961388111,
+      0.01182720810174942,
+      0.010398171842098236,
+      0.0076601519249379635,
+      0.007088989485055208
+    ],
+    "n_pcs_for_50pct": 99,
+    "n_pcs_for_80pct": 444
+  }
+}

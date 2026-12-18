@@ -1,0 +1,48 @@
+923 lines, 8453 proteins, 18 folds, 8420 with own transcript
+fold Lung done
+fold Haematopoietic and Lymphoid done
+fold Central Nervous System done
+fold Skin done
+fold Breast done
+fold Large Intestine done
+fold Bone done
+fold Ovary done
+fold Head and Neck done
+fold Esophagus done
+fold Kidney done
+fold Pancreas done
+fold Peripheral Nervous System done
+fold Stomach done
+fold Soft Tissue done
+fold Bladder done
+fold Thyroid done
+fold Liver done
+{
+  "n_complete": 109861,
+  "median": {
+    "own_rna": -0.025419632288015803,
+    "own_rna_state": -0.011120934380338676,
+    "rna_latent": -0.05181227695363044,
+    "prot_latent_from_rna": -0.04846560143214318,
+    "prot_latent": 0.21433144158973572
+  },
+  "frac_positive": {
+    "own_rna": 0.4091715895540729,
+    "own_rna_state": 0.47074029910523296,
+    "rna_latent": 0.33962916776654134,
+    "prot_latent_from_rna": 0.3570511828583392,
+    "prot_latent": 0.7506485468000473
+  },
+  "tissue_vote_mean": {
+    "own_rna": -0.07501350158077662,
+    "own_rna_state": -0.026235516322558414,
+    "rna_latent": -0.05943050117595114,
+    "prot_latent_from_rna": -0.05755426817252247,
+    "prot_latent": 0.23162372530159173
+  },
+  "paired_deltas_median": {
+    "state_minus_own": 0.025811591151945312,
+    "protfromrna_minus_state": -0.035617573665242874,
+    "oracle_minus_best_deployable": 0.13623883411074433
+  }
+}

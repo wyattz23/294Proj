@@ -1,0 +1,100 @@
+[('L1_new_line', 'free_t', 'L1_new_line'), ('L1_new_line', 'free_t', 'L3_new_platform_recentred'), ('L1_new_line', 'free_t', 'L3_new_platform_zeroshot'), ('L1_new_line', 'gauss', 'L0_new_entry'), ('L1_new_line', 'gauss', 'L1_new_line'), ('L1_new_line', 'gauss', 'L3_new_platform_recentred'), ('L1_new_line', 'gauss', 'L3_new_platform_zeroshot'), ('L1_new_line', 'nb', 'L0_new_entry'), ('L1_new_line', 'nb', 'L1_new_line'), ('L1_new_line', 'nb', 'L3_new_platform_recentred'), ('L1_new_line', 'nb', 'L3_new_platform_zeroshot'), ('L1_new_line', 't', 'L0_new_entry'), ('L1_new_line', 't', 'L1_new_line'), ('L1_new_line', 't', 'L3_new_platform_recentred'), ('L1_new_line', 't', 'L3_new_platform_zeroshot'), ('L1_new_line', 't_det', 'L0_new_entry'), ('L1_new_line', 't_det', 'L1_new_line'), ('L1_new_line', 't_det', 'L3_new_platform_recentred'), ('L1_new_line', 't_det', 'L3_new_platform_zeroshot'), ('L2_Haematopoietic_and_Lymphoid', 'free_t', 'L2_Haematopoietic_and_Lymphoid'), ('L2_Haematopoietic_and_Lymphoid', 't_det', 'L0_new_entry'), ('L2_Haematopoietic_and_Lymphoid', 't_det', 'L2_Haematopoietic_and_Lymphoid'), ('L2_Lung', 'free_t', 'L2_Lung'), ('L2_Lung', 't_det', 'L0_new_entry'), ('L2_Lung', 't_det', 'L2_Lung')]
+     model                          domain                   method   k  coverage   mcar   mnar   width  worst_decile_line  prot_q10      c  sd_cov
+0   free_t  L2_Haematopoietic_and_Lymphoid  conformal, ProCan lines  94     0.826  0.937  0.716   3.818              0.770     0.660  1.833   0.003
+1   free_t  L2_Haematopoietic_and_Lymphoid  conformal, target lines   5     0.899  0.964  0.833   4.591              0.857     0.777  2.204   0.016
+2   free_t  L2_Haematopoietic_and_Lymphoid  conformal, target lines  10     0.901  0.965  0.836   4.603              0.859     0.776  2.209   0.010
+3   free_t  L2_Haematopoietic_and_Lymphoid  conformal, target lines  20     0.899  0.965  0.834   4.581              0.857     0.768  2.199   0.007
+4   free_t  L2_Haematopoietic_and_Lymphoid  conformal, target lines  50     0.900  0.965  0.835   4.589              0.857     0.755  2.203   0.004
+5   free_t  L2_Haematopoietic_and_Lymphoid                  nominal   0     0.498  0.754  0.241   2.083              0.436     0.249    NaN     NaN
+6   free_t                         L2_Lung  conformal, ProCan lines  94     0.882  0.962  0.802   3.788              0.823     0.765  1.833   0.002
+7   free_t                         L2_Lung  conformal, target lines   5     0.897  0.967  0.826   3.970              0.842     0.790  1.921   0.019
+8   free_t                         L2_Lung  conformal, target lines  10     0.901  0.968  0.833   4.004              0.846     0.796  1.937   0.013
+9   free_t                         L2_Lung  conformal, target lines  20     0.900  0.968  0.832   3.995              0.846     0.795  1.933   0.007
+10  free_t                         L2_Lung  conformal, target lines  50     0.899  0.968  0.831   3.986              0.844     0.790  1.928   0.007
+11  free_t                         L2_Lung                  nominal   0     0.561  0.799  0.323   2.067              0.474     0.386    NaN     NaN
+12  free_t       L3_new_platform_recentred  conformal, ProCan lines  94     0.829  0.916  0.742   3.976              0.738     0.669  1.833   0.003
+13  free_t       L3_new_platform_recentred  conformal, target lines   5     0.895  0.950  0.840   4.714              0.821     0.778  2.173   0.020
+14  free_t       L3_new_platform_recentred  conformal, target lines  10     0.898  0.952  0.844   4.742              0.824     0.782  2.186   0.016
+15  free_t       L3_new_platform_recentred  conformal, target lines  20     0.897  0.951  0.842   4.720              0.822     0.780  2.176   0.014
+16  free_t       L3_new_platform_recentred  conformal, target lines  50     0.898  0.952  0.845   4.740              0.825     0.782  2.185   0.011
+17  free_t       L3_new_platform_recentred                  nominal   0     0.526  0.689  0.362   2.169              0.438     0.305    NaN     NaN
+18  free_t        L3_new_platform_zeroshot  conformal, ProCan lines  94     0.425  0.444  0.405   3.976              0.379     0.000  1.833   0.002
+19  free_t        L3_new_platform_zeroshot  conformal, target lines   5     0.899  0.869  0.928  13.832              0.871     0.178  6.376   0.009
+20  free_t        L3_new_platform_zeroshot  conformal, target lines  10     0.900  0.871  0.930  13.915              0.873     0.184  6.414   0.006
+21  free_t        L3_new_platform_zeroshot  conformal, target lines  20     0.900  0.870  0.929  13.876              0.872     0.177  6.396   0.005
+22  free_t        L3_new_platform_zeroshot  conformal, target lines  50     0.900  0.871  0.930  13.903              0.873     0.189  6.409   0.004
+23  free_t        L3_new_platform_zeroshot                  nominal   0     0.234  0.259  0.209   2.169              0.209     0.000    NaN     NaN
+24  free_t                        new line  conformal, ProCan lines  94     0.900  0.967  0.832   3.795              0.853     0.805  1.833   0.004
+25  free_t                        new line                  nominal   0     0.606  0.827  0.385   2.071              0.526     0.438    NaN     NaN
+26   gauss                    L0_new_entry  conformal, ProCan lines  94     0.900  0.975  0.826   4.288              0.865     0.798  2.707   0.001
+27   gauss                    L0_new_entry  conformal, target lines   5     0.898  0.974  0.821   4.260              0.864     0.795  2.689   0.012
+28   gauss                    L0_new_entry  conformal, target lines  10     0.899  0.974  0.823   4.270              0.865     0.799  2.696   0.008
+29   gauss                    L0_new_entry  conformal, target lines  20     0.901  0.975  0.826   4.293              0.868     0.806  2.710   0.007
+30   gauss                    L0_new_entry  conformal, target lines  50     0.900  0.975  0.826   4.288              0.868     0.819  2.707   0.004
+31   gauss                    L0_new_entry                  nominal   0     0.460  0.714  0.206   1.584              0.409     0.296    NaN     NaN
+32   gauss       L3_new_platform_recentred  conformal, ProCan lines  94     0.823  0.932  0.713   4.270              0.687     0.650  2.707   0.002
+33   gauss       L3_new_platform_recentred  conformal, target lines   5     0.890  0.962  0.819   5.141              0.795     0.761  3.259   0.036
+34   gauss       L3_new_platform_recentred  conformal, target lines  10     0.896  0.964  0.827   5.156              0.801     0.768  3.269   0.019
+35   gauss       L3_new_platform_recentred  conformal, target lines  20     0.894  0.964  0.825   5.138              0.799     0.766  3.257   0.019
+36   gauss       L3_new_platform_recentred  conformal, target lines  50     0.898  0.966  0.831   5.181              0.805     0.771  3.284   0.012
+37   gauss       L3_new_platform_recentred                  nominal   0     0.351  0.546  0.157   1.577              0.252     0.192    NaN     NaN
+38   gauss        L3_new_platform_zeroshot  conformal, ProCan lines  94     0.249  0.346  0.153   4.270              0.211     0.000  2.707   0.002
+39   gauss        L3_new_platform_zeroshot  conformal, target lines   5     0.898  0.879  0.918  13.523              0.872     0.258  8.573   0.010
+40   gauss        L3_new_platform_zeroshot  conformal, target lines  10     0.899  0.880  0.919  13.557              0.873     0.262  8.594   0.008
+41   gauss        L3_new_platform_zeroshot  conformal, target lines  20     0.901  0.881  0.920  13.608              0.875     0.269  8.626   0.006
+42   gauss        L3_new_platform_zeroshot  conformal, target lines  50     0.900  0.880  0.920  13.590              0.875     0.276  8.615   0.003
+43   gauss        L3_new_platform_zeroshot                  nominal   0     0.060  0.105  0.016   1.577              0.051     0.000    NaN     NaN
+44   gauss                        new line  conformal, ProCan lines  94     0.900  0.975  0.825   4.290              0.865     0.845  2.707   0.003
+45   gauss                        new line                  nominal   0     0.450  0.702  0.198   1.585              0.382     0.286    NaN     NaN
+46       t                    L0_new_entry  conformal, ProCan lines  94     0.902  0.975  0.830   4.380              0.874     0.807  2.491   0.001
+47       t                    L0_new_entry  conformal, target lines   5     0.898  0.973  0.823   4.331              0.871     0.802  2.463   0.011
+48       t                    L0_new_entry  conformal, target lines  10     0.899  0.974  0.824   4.339              0.871     0.806  2.468   0.008
+49       t                    L0_new_entry  conformal, target lines  20     0.900  0.974  0.827   4.355              0.873     0.811  2.477   0.006
+50       t                    L0_new_entry  conformal, target lines  50     0.900  0.974  0.827   4.354              0.873     0.825  2.477   0.004
+51       t                    L0_new_entry                  nominal   0     0.497  0.748  0.246   1.758              0.442     0.324    NaN     NaN
+52       t       L3_new_platform_recentred  conformal, ProCan lines  94     0.814  0.931  0.697   4.305              0.676     0.648  2.491   0.002
+53       t       L3_new_platform_recentred  conformal, target lines   5     0.890  0.963  0.817   5.244              0.793     0.769  3.035   0.036
+54       t       L3_new_platform_recentred  conformal, target lines  10     0.896  0.966  0.827   5.277              0.800     0.778  3.054   0.019
+55       t       L3_new_platform_recentred  conformal, target lines  20     0.894  0.965  0.824   5.249              0.798     0.774  3.038   0.019
+56       t       L3_new_platform_recentred  conformal, target lines  50     0.898  0.967  0.830   5.295              0.803     0.778  3.064   0.012
+57       t       L3_new_platform_recentred                  nominal   0     0.372  0.581  0.163   1.728              0.267     0.205    NaN     NaN
+58       t        L3_new_platform_zeroshot  conformal, ProCan lines  94     0.234  0.337  0.131   4.305              0.198     0.000  2.491   0.002
+59       t        L3_new_platform_zeroshot  conformal, target lines   5     0.899  0.882  0.915  13.482              0.872     0.304  7.802   0.011
+60       t        L3_new_platform_zeroshot  conformal, target lines  10     0.899  0.882  0.916  13.500              0.872     0.305  7.812   0.008
+61       t        L3_new_platform_zeroshot  conformal, target lines  20     0.900  0.883  0.917  13.533              0.873     0.309  7.832   0.006
+62       t        L3_new_platform_zeroshot  conformal, target lines  50     0.900  0.883  0.918  13.531              0.873     0.316  7.830   0.004
+63       t        L3_new_platform_zeroshot                  nominal   0     0.066  0.115  0.016   1.728              0.055     0.000    NaN     NaN
+64       t                        new line  conformal, ProCan lines  94     0.900  0.974  0.825   4.378              0.866     0.846  2.491   0.003
+65       t                        new line                  nominal   0     0.484  0.736  0.232   1.757              0.410     0.310    NaN     NaN
+66   t_det                    L0_new_entry  conformal, ProCan lines  94     0.914  0.962  0.865   3.844              0.880     0.819  2.087   0.001
+67   t_det                    L0_new_entry  conformal, target lines   5     0.900  0.956  0.844   3.675              0.863     0.799  1.994   0.013
+68   t_det                    L0_new_entry  conformal, target lines  10     0.900  0.956  0.845   3.673              0.864     0.800  1.994   0.008
+69   t_det                    L0_new_entry  conformal, target lines  20     0.900  0.956  0.844   3.667              0.863     0.799  1.990   0.007
+70   t_det                    L0_new_entry  conformal, target lines  50     0.900  0.956  0.845   3.669              0.865     0.804  1.992   0.004
+71   t_det                    L0_new_entry                  nominal   0     0.606  0.772  0.440   1.842              0.544     0.429    NaN     NaN
+72   t_det  L2_Haematopoietic_and_Lymphoid  conformal, ProCan lines  94     0.845  0.930  0.759   3.873              0.779     0.693  2.087   0.002
+73   t_det  L2_Haematopoietic_and_Lymphoid  conformal, target lines   5     0.898  0.955  0.841   4.486              0.850     0.775  2.416   0.014
+74   t_det  L2_Haematopoietic_and_Lymphoid  conformal, target lines  10     0.899  0.955  0.843   4.500              0.852     0.775  2.424   0.011
+75   t_det  L2_Haematopoietic_and_Lymphoid  conformal, target lines  20     0.901  0.956  0.845   4.513              0.854     0.773  2.431   0.009
+76   t_det  L2_Haematopoietic_and_Lymphoid  conformal, target lines  50     0.900  0.956  0.844   4.504              0.852     0.764  2.426   0.006
+77   t_det  L2_Haematopoietic_and_Lymphoid                  nominal   0     0.495  0.683  0.306   1.856              0.420     0.258    NaN     NaN
+78   t_det                         L2_Lung  conformal, ProCan lines  94     0.882  0.952  0.813   3.813              0.833     0.771  2.087   0.002
+79   t_det                         L2_Lung  conformal, target lines   5     0.900  0.959  0.840   4.024              0.853     0.798  2.202   0.012
+80   t_det                         L2_Lung  conformal, target lines  10     0.900  0.959  0.841   4.022              0.853     0.799  2.201   0.009
+81   t_det                         L2_Lung  conformal, target lines  20     0.900  0.960  0.841   4.022              0.854     0.799  2.201   0.006
+82   t_det                         L2_Lung  conformal, target lines  50     0.900  0.960  0.841   4.021              0.854     0.797  2.201   0.005
+83   t_det                         L2_Lung                  nominal   0     0.531  0.720  0.342   1.827              0.455     0.357    NaN     NaN
+84   t_det       L3_new_platform_recentred  conformal, ProCan lines  94     0.805  0.868  0.741   3.975              0.728     0.615  2.087   0.002
+85   t_det       L3_new_platform_recentred  conformal, target lines   5     0.898  0.931  0.865   5.153              0.847     0.779  2.705   0.023
+86   t_det       L3_new_platform_recentred  conformal, target lines  10     0.899  0.932  0.867   5.156              0.849     0.782  2.707   0.015
+87   t_det       L3_new_platform_recentred  conformal, target lines  20     0.899  0.931  0.866   5.138              0.848     0.781  2.697   0.011
+88   t_det       L3_new_platform_recentred  conformal, target lines  50     0.899  0.932  0.866   5.136              0.849     0.782  2.696   0.006
+89   t_det       L3_new_platform_recentred                  nominal   0     0.465  0.578  0.353   1.905              0.384     0.253    NaN     NaN
+90   t_det        L3_new_platform_zeroshot  conformal, ProCan lines  94     0.341  0.358  0.324   3.975              0.304     0.000  2.087   0.002
+91   t_det        L3_new_platform_zeroshot  conformal, target lines   5     0.901  0.877  0.924  13.899              0.874     0.248  7.296   0.010
+92   t_det        L3_new_platform_zeroshot  conformal, target lines  10     0.899  0.875  0.923  13.796              0.872     0.225  7.243   0.006
+93   t_det        L3_new_platform_zeroshot  conformal, target lines  20     0.899  0.876  0.923  13.805              0.873     0.228  7.247   0.006
+94   t_det        L3_new_platform_zeroshot  conformal, target lines  50     0.900  0.876  0.924  13.809              0.873     0.238  7.249   0.003
+95   t_det        L3_new_platform_zeroshot                  nominal   0     0.160  0.170  0.149   1.905              0.139     0.000    NaN     NaN
+96   t_det                        new line  conformal, ProCan lines  94     0.900  0.960  0.840   3.848              0.859     0.810  2.087   0.003
+97   t_det                        new line                  nominal   0     0.574  0.759  0.388   1.844              0.483     0.400    NaN     NaN

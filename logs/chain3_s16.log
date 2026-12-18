@@ -1,0 +1,69 @@
+26 model/level rows, 4288 proteins scored everywhere
+4288 proteins, 4285 with a reliability estimate
+
+=== transfer (CCLE r), ranked by |partial rho| ===
+         feature    n    rho  partial_rho
+cross_platform_r 4285  0.294        0.202
+        rna_mean 4285  0.292        0.151
+          length 4285 -0.163       -0.145
+          rna_sd 4285 -0.236       -0.119
+               r 4285  0.122        0.078
+         prot_sd 4285 -0.132        0.064
+     attenuation 3691 -0.015        0.050
+             f_K 4285  0.093        0.029
+      in_complex 4285  0.106       -0.023
+      tm_windows 4285 -0.062       -0.020
+   string_degree 4285  0.130       -0.012
+       abundance 4285  0.226        0.011
+     loc_nucleus 3970  0.048        0.010
+    loc_membrane 3970 -0.031        0.009
+       foldindex 4285 -0.027        0.009
+       detection 4285  0.357        0.002
+
+=== retention (CCLE r minus within-platform r) ===
+         feature    n    rho  partial_rho
+cross_platform_r 4285 -0.036        0.124
+     attenuation 3691 -0.067       -0.122
+         prot_sd 4285 -0.059       -0.101
+          rna_sd 4285 -0.113       -0.092
+          length 4285  0.001       -0.052
+               r 4285 -0.051        0.050
+       abundance 4285 -0.371       -0.042
+        rna_mean 4285 -0.147        0.030
+      in_complex 4285 -0.087       -0.029
+   string_degree 4285 -0.097       -0.026
+       foldindex 4285  0.031        0.026
+      tm_windows 4285  0.021       -0.018
+       detection 4285 -0.259        0.016
+     loc_nucleus 3970  0.024        0.011
+             f_K 4285 -0.044        0.009
+    loc_membrane 3970  0.002        0.001
+
+=== by family ===
+                 delta             median                  n         
+response     retention transfer retention transfer retention transfer
+family                                                               
+chaperonin      -0.385   -0.045    -0.441    0.534       8.0      8.0
+eif             -0.114    0.059    -0.170    0.636      42.0     42.0
+mitoribosome    -0.004    0.113    -0.061    0.687      71.0     71.0
+oxphos          -0.163   -0.077    -0.218    0.504      57.0     57.0
+proteasome      -0.384   -0.142    -0.439    0.438      41.0     41.0
+ribosome        -0.106    0.142    -0.161    0.717      77.0     77.0
+spliceosome     -0.030    0.092    -0.087    0.670      17.0     17.0
+
+well-measured subset: 1518 proteins
+worst transfer: BAX, NF2, SMARCA4, ENDOG, FLOT1, GNG10, HP1BP3, GHDC, FKBP11, TACC1
+best transfer: PFDN5, BRIX1, WDR36, RAB1A, TMED9, GSPT1, RANBP1, PFN1, UBE2N, WDR43
+
+{
+  "n_proteins": 4288,
+  "transfer_median": 0.5783060730515409,
+  "transfer_q25": 0.39927601708763993,
+  "transfer_q75": 0.7134740320166368,
+  "retention_median": -0.05664212817607439,
+  "frac_transfer_negative": 0.03451492537313433,
+  "frac_retention_better": 0.3882929104477612,
+  "rho_transfer_reliability": 0.29388327292163785,
+  "rho_transfer_mrna_r": 0.1224518171741014,
+  "n_well_measured": 1518
+}

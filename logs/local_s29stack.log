@@ -1,0 +1,65 @@
+922 lines, 1556 proteins, 19529 edges, 1556 annotated
+rewired 20
+two-hop: 75766 pairs vs 19529 direct
+twohop_stacked Lung 67 1056
+twohop_stacked Haematopoietic and Lymphoid 27 975
+twohop_stacked Breast 27 1008
+twohop_stacked Large Intestine 24 996
+twohop_stacked Skin 23 975
+twohop_stacked Pancreas 16 889
+twohop_stacked Ovary 12 804
+twohop_stacked Esophagus 12 854
+twohop_stacked Liver 10 721
+twohop_stacked Stomach 10 775
+twohop_stacked Kidney 10 712
+twohop_stacked Central Nervous System 10 772
+twohop_stacked {
+ "n_pairs": 10537,
+ "n_proteins": 1070,
+ "n_tissues": 12,
+ "base_R2": 0.13367210937424742,
+ "base_r": 0.5385048491011405,
+ "same2": {
+  "gain": 0.004099015367576504,
+  "ci": [
+   0.0031135809221483793,
+   0.005217652574859935
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.0029010912850633446,
+  "null_median": 0.0031745534117456784,
+  "null_max": 0.0036266993598987976,
+  "null_min": 0.0029230705045523303,
+  "n_null": 20,
+  "n_null_ge": 0
+ },
+ "other2": {
+  "gain": 0.003453807228799205,
+  "ci": [
+   0.002396731320813019,
+   0.004628141018390406
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.0022709923318254047,
+  "null_median": 0.002074996445564789,
+  "null_max": 0.002303300276193974,
+  "null_min": 0.0016473879280461308,
+  "n_null": 20,
+  "n_null_ge": 0
+ },
+ "rna2": {
+  "gain": 0.00038971329797199417,
+  "ci": [
+   -9.006037857289921e-05,
+   0.0008655335654671519
+  ],
+  "tissues_pos": 7,
+  "gain_r": 0.0002880056388615294,
+  "null_median": 0.0004222607112876753,
+  "null_max": 0.000632611558216418,
+  "null_min": 0.0002171269474664043,
+  "n_null": 20,
+  "n_null_ge": 11
+ }
+}
+TWOHOP DONE

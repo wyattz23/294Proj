@@ -1,0 +1,6 @@
+lines 922  proteins 8453  with transcript 8420
+Traceback (most recent call last):
+  File "/scratch/users/xiangz/294Proj/src/s13_cnv.py", line 52, in <module>
+    assert C.shape == (len(common), len(sym)), C.shape
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (923, 8453)

@@ -1,0 +1,98 @@
+922 lines, 1556 proteins, 19529 edges, 1556 annotated
+ceiling_procan Lung 67 1109
+ceiling_procan Haematopoietic and Lymphoid 27 1072
+ceiling_procan Breast 27 1108
+ceiling_procan Large Intestine 24 1104
+ceiling_procan Skin 23 1098
+ceiling_procan Pancreas 16 1061
+ceiling_procan Ovary 12 985
+ceiling_procan Esophagus 12 1035
+ceiling_procan Liver 10 896
+ceiling_procan Stomach 10 955
+ceiling_procan Kidney 10 877
+ceiling_procan Central Nervous System 10 953
+ceiling_procan {
+ "n_pairs": 11876,
+ "partners_rna": 1.4794632051037497e-05,
+ "partners_same": 0.1421516001933956,
+ "partners_other": 0.13059404703923558,
+ "partners_xlab": 0.015165081349861042,
+ "self_other_runs": 0.4784578242543927,
+ "self_other_runs_r": 0.32190726690646365,
+ "self_xlab": 0.05596648833594092,
+ "self_xlab_r": 0.044657942993130785
+}
+ceiling_ccle Lung 67 1213
+ceiling_ccle Haematopoietic and Lymphoid 27 1204
+ceiling_ccle Breast 27 1209
+ceiling_ccle Large Intestine 24 1214
+ceiling_ccle Skin 23 1204
+ceiling_ccle Pancreas 16 1211
+ceiling_ccle Ovary 12 1211
+ceiling_ccle Esophagus 12 1208
+ceiling_ccle Liver 10 1201
+ceiling_ccle Stomach 10 1198
+ceiling_ccle Kidney 10 1201
+ceiling_ccle Central Nervous System 10 1203
+ceiling_ccle {
+ "n_pairs": 14137,
+ "partners_rna": 0.0006191060143022342,
+ "partners_same": 0.2025964718104587,
+ "partners_xlab": 0.010361453193757872,
+ "self_xlab": 0.03874774752498908,
+ "self_xlab_r": 0.02968852774850837
+}
+{
+ "within_tissue": {
+  "protein_split_half": {
+   "median": 0.7127240031968312,
+   "q25": 0.4366021829083944,
+   "q75": 0.8832607467009689,
+   "n": 1132
+  },
+  "protein_cross_lab": {
+   "median": 0.3314041837631067,
+   "q25": 0.20394522908720303,
+   "q75": 0.4511999001210014,
+   "n": 1303
+  },
+  "complex_mean_split_half": {
+   "median": 0.8188271730364964,
+   "q25": 0.6083216465819581,
+   "q75": 0.9364185534065572,
+   "n": 1542
+  },
+  "complex_mean_cross_lab": {
+   "median": 0.3515818363260672,
+   "q25": 0.2488911104872312,
+   "q75": 0.4400295456617097,
+   "n": 1543
+  }
+ },
+ "within_tissue_minus_RNA": {
+  "protein_split_half": {
+   "median": 0.641179052144534,
+   "q25": 0.37655803864575765,
+   "q75": 0.8505036229477598,
+   "n": 1132
+  },
+  "protein_cross_lab": {
+   "median": 0.22539683929701188,
+   "q25": 0.13257405823854546,
+   "q75": 0.31304186742470297,
+   "n": 1303
+  },
+  "complex_mean_split_half": {
+   "median": 0.7931179932996162,
+   "q25": 0.5780147332845701,
+   "q75": 0.9288417714135002,
+   "n": 1542
+  },
+  "complex_mean_cross_lab": {
+   "median": 0.2905624652621434,
+   "q25": 0.2039191980107813,
+   "q75": 0.3578945769047198,
+   "n": 1543
+  }
+ }
+}

@@ -1,0 +1,119 @@
+923 paired lines; Zr (923, 32) Zp (923, 64)
+folds: {'Lung': 167, 'Haematopoietic and Lymphoid': 161, 'Central Nervous System': 54, 'Skin': 54, 'Breast': 49, 'Large Intestine': 47, 'Bone': 41, 'Ovary': 41, 'Head and Neck': 38, 'Esophagus': 35, 'Kidney': 33, 'Pancreas': 30, 'Peripheral Nervous System': 30, 'Stomach': 27, 'Soft Tissue': 18, 'Bladder': 18, 'Thyroid': 16, 'Liver': 16, 'Cervix': 13}
+ridge median within-tissue R2 -0.080  global-ref R2 0.168
+mlp median within-tissue R2 -0.048  global-ref R2 0.196
+random-split R2 0.303
+tissue probe: prot 0.682 rna 0.747 residual 0.661 (base 0.188)
+{
+  "n_paired": 923,
+  "folds": {
+    "Lung": 167,
+    "Haematopoietic and Lymphoid": 161,
+    "Central Nervous System": 54,
+    "Skin": 54,
+    "Breast": 49,
+    "Large Intestine": 47,
+    "Bone": 41,
+    "Ovary": 41,
+    "Head and Neck": 38,
+    "Esophagus": 35,
+    "Kidney": 33,
+    "Pancreas": 30,
+    "Peripheral Nervous System": 30,
+    "Stomach": 27,
+    "Soft Tissue": 18,
+    "Bladder": 18,
+    "Thyroid": 16,
+    "Liver": 16,
+    "Cervix": 13
+  },
+  "mapping": {
+    "ridge": {
+      "per_fold": [
+        {
+          "tissue": "Lung",
+          "n": 167,
+          "r2_within_tissue": 0.06229204353834494,
+          "r2_global_ref": 0.13565280816440306
+        },
+        {
+          "tissue": "Haematopoietic and Lymphoid",
+          "n": 161,
+          "r2_within_tissue": -0.8207730195205702,
+          "r2_global_ref": -0.06804273671848571
+        },
+        {
+          "tissue": "Central Nervous System",
+          "n": 54,
+          "r2_within_tissue": -0.04415613865141843,
+          "r2_global_ref": 0.21121787469891629
+        },
+        {
+          "tissue": "Skin",
+          "n": 54,
+          "r2_within_tissue": -0.46244375628098755,
+          "r2_global_ref": 0.00866471690238757
+        },
+        {
+          "tissue": "Breast",
+          "n": 49,
+          "r2_within_tissue": -0.14648905588068906,
+          "r2_global_ref": 0.08306177276568438
+        },
+        {
+          "tissue": "Large Intestine",
+          "n": 47,
+          "r2_within_tissue": -0.04072256416345321,
+          "r2_global_ref": 0.20815707566441966
+        },
+        {
+          "tissue": "Bone",
+          "n": 41,
+          "r2_within_tissue": -0.1523013272198266,
+          "r2_global_ref": 0.06570801720696184
+        },
+        {
+          "tissue": "Ovary",
+          "n": 41,
+          "r2_within_tissue": 0.0153683243449938,
+          "r2_global_ref": 0.16797347385283856
+        },
+        {
+          "tissue": "Head and Neck",
+          "n": 38,
+          "r2_within_tissue": -0.09906941907828903,
+          "r2_global_ref": 0.29526364227996504
+        },
+        {
+          "tissue": "Esophagus",
+          "n": 35,
+          "r2_within_tissue": 0.02131264997322091,
+          "r2_global_ref": 0.19810604957753786
+        },
+        {
+          "tissue": "Kidney",
+          "n": 33,
+          "r2_within_tissue": -0.4327710131856506,
+          "r2_global_ref": 0.12979280741035915
+        },
+        {
+          "tissue": "Pancreas",
+          "n": 30,
+          "r2_within_tissue": -0.13879183181674537,
+          "r2_global_ref": 0.19748865544272598
+        },
+        {
+          "tissue": "Peripheral Nervous System",
+          "n": 30,
+          "r2_within_tissue": -0.5089797693068159,
+          "r2_global_ref": 0.16596909050832453
+        },
+        {
+          "tissue": "Stomach",
+          "n": 27,
+          "r2_within_tissue": 0.11745662344116481,
+          "r2_global_ref": 0.2028288116076047
+        },
+        {
+          "tissue": "Soft Tissue",
+          "n": 1

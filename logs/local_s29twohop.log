@@ -1,0 +1,107 @@
+922 lines, 1556 proteins, 19529 edges, 1556 annotated
+rewired 20
+two-hop: 75766 pairs vs 19529 direct
+twohop Lung 67 1024
+twohop Haematopoietic and Lymphoid 27 950
+twohop Breast 27 979
+twohop Large Intestine 24 972
+twohop Skin 23 948
+twohop Pancreas 16 869
+twohop Ovary 12 788
+twohop Esophagus 12 836
+twohop Liver 10 706
+twohop Stomach 10 758
+twohop Kidney 10 695
+twohop Central Nervous System 10 756
+twohop {
+ "n_pairs": 10281,
+ "n_proteins": 1039,
+ "n_tissues": 12,
+ "base_R2": -0.04605159774807569,
+ "base_r": 0.35748560975077576,
+ "rna": {
+  "gain": -0.00016205568214086122,
+  "ci": [
+   -0.0019487694925679107,
+   0.0015216209678463551
+  ],
+  "tissues_pos": 6,
+  "gain_r": 0.0005109025796727205,
+  "null_median": -0.00012864636611458155,
+  "null_max": 0.0005116715440044578,
+  "null_min": -0.0009196834504515463,
+  "n_null": 20,
+  "n_null_ge": 13
+ },
+ "rna2": {
+  "gain": -7.411095486741422e-05,
+  "ci": [
+   -0.00414337639096853,
+   0.0033747962681460863
+  ],
+  "tissues_pos": 5,
+  "gain_r": 0.00038873927323837716,
+  "null_median": -0.0005537225043549324,
+  "null_max": -0.0002517019716438464,
+  "null_min": -0.0009498652192644572,
+  "n_null": 20,
+  "n_null_ge": 0
+ },
+ "same": {
+  "gain": 0.10578195990722034,
+  "ci": [
+   0.08438220588678805,
+   0.12975684715460337
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.09703542620393409,
+  "null_median": 0.021288010674892,
+  "null_max": 0.02507288295276597,
+  "null_min": 0.018685391613135108,
+  "n_null": 20,
+  "n_null_ge": 0
+ },
+ "same2": {
+  "gain": 0.047496279110263356,
+  "ci": [
+   0.0319889222772668,
+   0.06554591475349972
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.04983153745897595,
+  "null_median": 0.03591895530850792,
+  "null_max": 0.03731549672328997,
+  "null_min": 0.03422637568860239,
+  "n_null": 20,
+  "n_null_ge": 0
+ },
+ "other": {
+  "gain": 0.09929247719495861,
+  "ci": [
+   0.07870857784800353,
+   0.12289827484168712
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.08846386007828415,
+  "null_median": 0.018749346422351515,
+  "null_max": 0.024176849728504826,
+  "null_min": 0.015103579758594438,
+  "n_null": 20,
+  "n_null_ge": 0
+ },
+ "other2": {
+  "gain": 0.04238134624837266,
+  "ci": [
+   0.02963609916073643,
+   0.05637763773725672
+  ],
+  "tissues_pos": 12,
+  "gain_r": 0.04231543301221358,
+  "null_median": 0.029468382212449944,
+  "null_max": 0.031220498741990135,
+  "null_min": 0.027465036648140203,
+  "n_null": 20,
+  "n_null_ge": 0
+ }
+}
+TWOHOP DONE

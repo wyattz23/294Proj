@@ -1,0 +1,41 @@
+lines 923  proteins 8453  with transcript 8420
+reusing cached CN matrix (923, 8453)
+genes with CN in >50% of lines: 7920
+CCLE lines usable here: 289
+
+dosage-responsive genes: 6029 of 7916
+     family    n  att_procan  att_ccle  att_procan_other  att_ccle_other     p_procan       p_ccle
+ chaperonin    8    1.378453  1.081495          0.533037        0.323734 3.589509e-05 6.659665e-06
+   ribosome   61    1.089162  1.150235          0.528815        0.319819 1.423064e-22 2.429353e-28
+ proteasome   40    1.072361  0.844754          0.530421        0.321267 3.733024e-15 1.597640e-12
+spliceosome   17    0.665543  0.876863          0.533322        0.322727 1.013829e-01 4.506260e-06
+ in_complex 1609    0.606680  0.534211          0.505905        0.266951 5.811067e-15 2.722930e-89
+     oxphos   78    0.545045  0.750022          0.533674        0.320591 6.758737e-01 3.693409e-14
+{
+  "n_lines": 923,
+  "n_genes_with_cn": 7920,
+  "n_tested": 7916,
+  "n_dosage_responsive": 6029,
+  "slope_rna_median": 0.4776433100692406,
+  "slope_prot_median": 0.22350010842543738,
+  "slope_ccle_median": 0.31420080569318143,
+  "attenuation_median": 0.533749305588531,
+  "attenuation_ccle_median": 0.32509731618946464,
+  "frac_attenuated_25": 0.7044285951235694,
+  "frac_attenuated_25_ccle": 0.5284458450821031,
+  "spearman_procan_vs_ccle_attenuation": 0.38464996925048944,
+  "p_procan_vs_ccle": 8.747255467901137e-190,
+  "n_both": 5395,
+  "spearman_attenuation_vs_degree": 0.1303168186822716,
+  "p_att_degree": 4.926533269199482e-21,
+  "spearman_attenuation_ccle_vs_degree": 0.29301807762184595,
+  "p_att_ccle_degree": 1.5858648967634048e-95,
+  "partial_attenuation_vs_degree": 0.2200384177895412,
+  "partial_attenuation_ccle_vs_degree": 0.26286065275794024,
+  "n_partial": 5173,
+  "spearman_attenuation_vs_gap": 0.4380343015181765,
+  "p_att_gap": 1.5501105865123574e-241,
+  "partial_attenuation_vs_degree_rel": 0.11169122952790606,
+  "partial_attenuation_ccle_vs_degree_rel": 0.18939671050976617,
+  "n_partial_rel": 4791
+}

@@ -1,0 +1,31 @@
+923 paired lines
+8420 of 8453 proteins have a matching transcript
+18 folds covering 875 lines
+fold Lung done
+fold Haematopoietic and Lymphoid done
+fold Central Nervous System done
+fold Skin done
+fold Breast done
+fold Large Intestine done
+fold Bone done
+fold Ovary done
+fold Head and Neck done
+fold Esophagus done
+fold Kidney done
+fold Pancreas done
+fold Peripheral Nervous System done
+fold Stomach done
+fold Soft Tissue done
+fold Bladder done
+fold Thyroid done
+fold Liver done
+{
+  "own_rna": -0.07873281893113004,
+  "rna_latent": -0.13534588518427118,
+  "prot_latent": 0.20874089666390538
+}
+{
+  "paired_n": 109861,
+  "delta_rnalatent_minus_ownrna": -0.0729998160454518,
+  "delta_protlatent_minus_rnalatent": 0.3363733670296398
+}
